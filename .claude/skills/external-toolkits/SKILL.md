@@ -6,6 +6,7 @@ description: Use Ara 3D Gen (realistic 3D characters, 261 animations, GLB/FBX ex
 # External toolkits (Ara 3D Gen + Agent Video Toolkit)
 
 Full reference: `docs/integrations/external-toolkits.md`. Read it before first use in a session.
+Role contract (always applies): `docs/integrations/production-role.md`. Never write or change the user's scripts or narration.
 
 ## Where they are
 

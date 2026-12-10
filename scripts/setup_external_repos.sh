@@ -17,7 +17,8 @@ case "${1:-}" in --with-deps) MODE="deps" ;; --check) MODE="check" ;; esac
 # The folder that holds the OpenMontage checkout (where cloud setup scripts start).
 if [ -d OpenMontage ]; then BASE="$PWD"
 elif [ -d ../OpenMontage ]; then BASE="$(cd .. && pwd)"
-else BASE="$(cd "$(dirname "$0")/../.." && pwd)"; fi
+else printf '[external-repos] no OpenMontage folder here or one level up; nothing to do\n'
+  [ "$MODE" = check ] && exit 1 || exit 0; fi
 
 # name | folder | url | pinned commit (verified 2026-12-10)
 PINS="ara-3d-gen|3d-gen|https://github.com/olatunde85/3d-gen|e7e0c390756d71077b762e0156750aaad42e3612
