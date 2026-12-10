@@ -13,4 +13,7 @@ In short:
 - Claude's job: 3D scenes, characters, environments, cameras, lighting, materials, rendering,
   sync to the supplied voiceover, compositing, sound integration, assembly and reusable workflows.
 - Missing text, a label, or a factual detail a shot needs: ask the user.
+- Materials: MP3 = timing master (never edited or replaced); script = read-only reference; workflow = the brief.
+- On screen: English only (keywords, titles, labels, science terms, English numerals). No Hindi text. No subtitles or captions in any language.
+- Run the intake check in the contract and get approval before production.
 - Visual and technical decisions: propose them within the user's creative direction and get approval for major ones.
