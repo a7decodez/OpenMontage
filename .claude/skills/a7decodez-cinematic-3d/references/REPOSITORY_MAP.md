@@ -5,7 +5,9 @@ Inspected on 2026-12-16 (README, LICENSE, install docs, examples, source layout,
 Third-party code is referenced, never copied into this skill; each keeps its own licence and attribution.
 
 Machine at inspection: Blender **4.2.9 LTS** (CPU, 4 cores), ffmpeg, Python 3.13 (numpy, scipy, OpenCV,
-faster-whisper with the `medium` model cached), Node 22, Bun, uv. No GPU. No Natron.
+faster-whisper with the `medium` model cached), Node 22, Bun, uv. No GPU. No Natron. `websockets` 17.4 installed
+in the 2026-12-16 repair, so OpenMontage's full tool registry loads. Blender version requirements per integration:
+`BLENDER_COMPATIBILITY.md`.
 
 ## Owner repositories
 
@@ -15,8 +17,8 @@ faster-whisper with the `medium` model cached), Node 22, Bun, uv. No GPU. No Nat
 | [a7decodez/agent-video-toolkit](https://github.com/a7decodez/agent-video-toolkit) | MIT | Remotion templates, `tools/qc.py`, `copy_lint.py`, `sync_timing.py`, `docs/timing.md`, `docs/qc.md`, Blender (`tools/blender_render.py`), Manim | QC rules, loudness fix, copy lint for English on-screen text, timing method | Cloned at `/home/user/agent-video-toolkit`; `uv sync` needed for its tools | Run `uv run tools/copy_lint.py --text "..."` on new keywords; read `docs/timing.md`, `docs/qc.md`; `qc.py --render` for loudness | Remotion needs Node deps installed per template |
 | [a7decodez/blender-agent-studio](https://github.com/a7decodez/blender-agent-studio) (fork of ifBars) | MIT | Claude Code plugin: bounded Blender MCP tools, 12 workflow skills (modeling, procedural, animation, character, rendering, simulation, asset validation, iterative refinement) | Modular Blender scene building with render-checked iterations | Source only (plugin not installed in this session; tested on Blender 5.2) | Read its skills (`plugins/blender-agent-studio/skills/*/SKILL.md`) for modelling, simulation and validation method; install the plugin on a machine with Blender 5.2 for its MCP tools | Blender 4.2 here: plugin untested on it |
 | [a7decodez/3d-gen](https://github.com/a7decodez/3d-gen) (Ara 3D Gen) | MIT; base assets CC0 | Browser/CLI character builder (78 presets, 261 animations), export GLB/FBX/OBJ; Studio films; MCP server | Characters with CC0 base assets and mocap, as an alternative to the VRM heroine | Source + `node_modules` present; `npx ara3d export` CLI per its README | Export a rigged GLB, import in Blender, light and render in Cycles | Stylised realism; check a character's own asset licence |
-| [a7decodez/sfx-kit](https://github.com/a7decodez/sfx-kit) (fork of wyzowl) | CC0 1.0 | 320 sounds in 28 categories, each with use/avoid notes, duration, **sync point**, loudness | Primary recorded SFX library | Cloned read-only at `/home/user/a7decodez/sfx-kit` | Indexed by `scripts/sfx_catalog.py` | Few ambiences, no lab/water beds |
-| [a7decodez/A7-Sfx-kit-](https://github.com/a7decodez/A7-Sfx-kit-) | none (empty) | **Empty on GitHub** (no commits) | — | Attached, empty | The catalogue indexes it automatically once it has a `sounds.json` (sfx-kit format) | Upload the owner's sounds to use them |
+| [a7decodez/sfx-kit](https://github.com/a7decodez/sfx-kit) (fork of wyzowl) | CC0 1.0 | 320 sounds in 28 categories, each with use/avoid notes, duration, **sync point**, loudness | Primary recorded SFX library | Cloned read-only at `/home/user/a7decodez/sfx-kit` | Indexed by `scripts/sfx_catalog.py` | Few ambiences, no lab/water beds (the A7 library's synthesised CC0 beds fill them) |
+| [a7decodez/A7-Sfx-kit-](https://github.com/a7decodez/A7-Sfx-kit-) | none (empty) | **Empty on GitHub** (no commits) | — | Attached, empty | The catalogue indexes it automatically once it has a `sounds.json` (sfx-kit format); audio without one is listed as UNVERIFIED | Natural home for the A7 library (`sfx_synth.py` output + `sounds.json`) once the owner approves a push |
 
 ## New repositories
 

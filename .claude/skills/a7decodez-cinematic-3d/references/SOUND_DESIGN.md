@@ -14,11 +14,15 @@ python3 scripts/sfx_catalog.py gaps                  # categories with fewer tha
 | a7decodez/sfx-kit | CC0 1.0 | 320 sounds with use/avoid notes and a measured **sync point** (`sync@`): put that point on the visual peak |
 | agent-video-editor library | CC0 1.0 | 113 SFX + 15 music beds; includes three 30-45 s ambience beds |
 | OpenMontage hyperframes sfx | Pixabay Content Licence | 19 sounds (whoosh-cinematic, riser, impact-bass, sparkle…): commercial use without credit; do not resell raw files |
-| A7-Sfx-kit | owner | Empty on GitHub when this skill was built; indexed automatically once it has a sounds.json |
+| A7-Sfx-kit | owner | Empty on GitHub when this skill was built; indexed automatically once it has a sounds.json. Audio added without one is indexed as UNVERIFIED and never offered by `--commercial` |
+| A7 library (`$A7_LIBRARY`, default `/home/user/a7-sfx-library`) | CC0 1.0 (own work) | 25 seamless 30 s ambience beds made by `scripts/sfx_synth.py` (room tone, lab, server room, wind, rain, ocean, stream, dawn birds, night forest, fire, city, underwater, sonar, tension drone, space, heartbeat, neural shimmer), −30 LUFS, static gain. Deterministic: the same command rebuilds identical files, so only the generator needs keeping. `scripts/sfx_fetch_commons.py` adds Wikimedia Commons recordings whose per-file licence metadata says CC0 (author, page URL and SHA-1 recorded) |
 
 A7 categories: cinematic_impacts, whooshes, risers, mechanical, industrial_ambience, lab_science, water_liquid,
-particles, environment_ambience, transitions. At build time `environment_ambience` was the only gap (3 usable
-files): synthesise ambience beds (filtered noise, room tone, wind) in the project's `sound.py`, as Lucid Dreaming did.
+particles, environment_ambience, transitions, plus (since the repair) room_tone, weather, nature, city_urban, underwater,
+cinematic_atmosphere. With the A7 library, environment_ambience went from 3 to 28 usable sounds; `underwater` (3) is still
+under the gap threshold of 5. Beds are synthetic: good under narration, but not a substitute for a real field recording
+in a quiet, exposed moment. Add real CC0 recordings with `sfx_fetch_commons.py` from a network Commons does not
+throttle (this container's searches were refused as "too busy" on 2026-12-16).
 
 ## Selection logic (per event)
 1. List visual events from the shot list: transitions, reveals, impacts, object actions, data appearing.

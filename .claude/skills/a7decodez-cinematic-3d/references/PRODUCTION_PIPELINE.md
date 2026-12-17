@@ -5,7 +5,7 @@ Stages with gates. ⛔ = stop and wait for the owner. Times are rough CPU estima
 | # | Stage | Do | Tools | Output | Gate |
 |---|---|---|---|---|---|
 | 0 | Intake | Copy the narration read-only into the project; record its md5. Read the script. Ask only what cannot be inferred | `scripts/narration_analysis.py` | `narration_lock.json` | — |
-| 1 | Audio analysis | Words, measured onsets, pauses, sentence spans; fill words Whisper missed from the script | `narration_analysis.py` (faster-whisper medium, local) | `words.tsv`, `sentences.tsv`, `scene_plan_seed.tsv` | — |
+| 1 | Audio analysis | Words, measured onsets, pauses, sentence spans, speech without words; never invent a missed word | `narration_analysis.py` (faster-whisper medium, local, pause-chunked) | `words.tsv`, `sentences.tsv`, `scene_plan_seed.tsv`, `uncovered_speech.tsv` | — |
 | 2 | Subject analysis | What must be seen; the science claims and their evidence | web search for primary sources | `SCIENCE.md`, `FACT_CHECK.md` | — |
 | 3 | Treatment | Worlds (reality / dream or subject / science), palette and grades from the bible, hook, ending callback | STYLE_BIBLE.md | `templates/PROJECT_BRIEF.md` filled | ⛔ brief approval |
 | 4 | Storyboard and shot list | One development every 2.5-4 s, each shot on its words, transitions with motivations, keywords with onsets | CINEMATOGRAPHY.md, TRANSITIONS.md | `SHOT_LIST.md`, keyword sheet (text, onset) | ⛔ shot list + keyword approval (then LOCK the keywords) |
@@ -16,7 +16,7 @@ Stages with gates. ⛔ = stop and wait for the owner. Times are rough CPU estima
 | 9 | Edit build | Timeline (shots, keys, transitions, keyword sheet), 2.5D camera, grades, graphics; build in 20 s chunks sequentially | engine `film/build_film.py`, `timeline.py`, `graphics.py`, `motion.py` | `film/build/c*.mp4` | — |
 | 10 | Sound | Score + SFX on visual events from the catalogue; duck under narration; -14 LUFS | `sfx_catalog.py`, engine `sound.py` | `mix.wav`, `SFX_MANIFEST.md` | — |
 | 11 | Assembly | Concat chunks, mux with the mix; OpenMontage `video_stitch` / `audio_mixer` and its project workspace + checkpoints | OpenMontage | `review_preview_full_vN.mp4` | — |
-| 12 | QC | Full checklist | `render_qc.py`, QUALITY_CONTROL.md | `qc.json`, contact sheet | — |
+| 12 | QC | Stage gates, then the full checklist | `pipeline_check.py` (runs `render_qc.py` last), QUALITY_CONTROL.md | `pipeline_report.json`, `qc_report.json`, contact sheet | NOT COMPLETE on any FAIL |
 | 13 | Review | Send the share copy and the contact sheet; list known limits honestly | — | — | ⛔ owner approval of the full-length preview |
 | 14 | Final export | Only after explicit approval; reuse the approved frames bit-for-bit when they are already master quality | ffmpeg | `final_9x16.mp4` | re-run `render_qc.py` |
 
@@ -29,8 +29,9 @@ Stages with gates. ⛔ = stop and wait for the owner. Times are rough CPU estima
 - The picture is rendered by this skill's engine (Blender plates + `build_film.py`); OpenMontage assembles,
   mixes, checkpoints and reviews. Use only local tools: its generation tools default to paid providers.
 - Verified importable here: `tools.video.video_stitch`, `video_compose`, `tools.audio.audio_mixer`,
-  `tools.analysis.visual_qa`, `composition_validator`, `lib.checkpoint`. The full registry needs
-  `pip install -r requirements.txt` (missing `websockets` at inspection).
+  `tools.analysis.visual_qa`, `composition_validator`, `lib.checkpoint`. The full registry loads since
+  `websockets` 17.4 was installed in the repair (164 tools registered, 39 available locally; the rest need paid keys or
+  a GPU). `video_stitch` cut and crossfade and the `blender_world` doctor (Blender 4.2.9) were tested.
 
 ## Tool selection
 | Need | First choice | Alternatives |

@@ -30,6 +30,11 @@ REPOS = {  # path: required?
     "/home/user/ext/video-production-skills/skills/video-evaluate/SKILL.md": False,
     "/home/user/ext/agent-video-editor/skills/editing-videos/library/catalog.json": False,
 }
+# Added by the 2026-12-16 repair; reported after the original 64 checks so those stay comparable run to run.
+REQUIRED_V2 = ["README.md", "TEST_REPORT.md", "references/BLENDER_COMPATIBILITY.md", "scripts/keyword_timing.py",
+               "scripts/pipeline_check.py", "scripts/render_estimate.py", "scripts/cycles_cpu.py", "scripts/sfx_synth.py",
+               "scripts/sfx_fetch_commons.py"]
+OPTIONAL_V2 = {"/home/user/a7-sfx-library/sounds.json": "A7 library (regenerate: scripts/sfx_synth.py)"}
 res = []
 
 
@@ -67,8 +72,22 @@ if cat.exists():
 else:
     rec("sfx catalogue built", False, "run scripts/sfx_catalog.py build")
 
+n_original = len(res)
+for f in REQUIRED_V2: rec(f"file {f}", (SKILL / f).exists())
+for path, what in OPTIONAL_V2.items(): rec(f"library {what}", Path(path).exists(), path, required=False)
+try:
+    import importlib.util; ok = importlib.util.find_spec("websockets") is not None
+except Exception: ok = False
+rec("python package websockets (OpenMontage full registry)", ok, "pip install 'websockets>=14.0'", required=False)
+if cat.exists():
+    cats = {c for e in d["sounds"] for c in e.get("a7_categories", [])}
+    need = {"environment_ambience", "room_tone", "weather", "nature", "city_urban", "underwater", "cinematic_atmosphere", "lab_science"}
+    rec("catalogue covers the ambience categories", need <= cats, f"missing {sorted(need - cats)}" if not need <= cats else f"{len(need)} categories present")
+
 for r in res: print(f"{r['result']:4s} {r['check']}  {r['detail']}")
 fails = [r for r in res if r["result"] == "FAIL"]
-print(f"\n{len(res)} checks: {sum(r['result'] == 'PASS' for r in res)} pass, {sum(r['result'] == 'WARN' for r in res)} warn, {len(fails)} fail")
+print(f"\noriginal structure checks: {sum(r['result'] == 'PASS' for r in res[:n_original])}/{n_original} pass; "
+      f"repair checks: {sum(r['result'] == 'PASS' for r in res[n_original:])}/{len(res) - n_original} pass")
+print(f"{len(res)} checks: {sum(r['result'] == 'PASS' for r in res)} pass, {sum(r['result'] == 'WARN' for r in res)} warn, {len(fails)} fail")
 if "--json" in sys.argv: json.dump(res, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
 sys.exit(1 if fails else 0)

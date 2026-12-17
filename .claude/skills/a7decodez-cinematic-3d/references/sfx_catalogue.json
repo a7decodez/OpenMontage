@@ -3,15 +3,18 @@
   "sfx-kit": "/home/user/a7decodez/sfx-kit",
   "agent-video-editor": "/home/user/ext/agent-video-editor/skills/editing-videos/library",
   "openmontage-hyperframes": "/home/user/OpenMontage/.agents/skills/hyperframes-media/assets/sfx",
-  "a7-sfx-kit": "/home/user/A7-Sfx-kit-"
+  "a7-sfx-kit": "/home/user/A7-Sfx-kit-",
+  "a7-library": "/home/user/a7-sfx-library"
  },
  "report": [
   "sfx-kit: 320 sounds",
+  "A7 library: 25 from A7 synthesised (scripts/sfx_synth.py)",
+  "A7-Sfx-kit: empty (the GitHub repository had no commits on 2026-12-16)",
   "agent-video-editor: 128 sounds (incl. music)",
   "openmontage-hyperframes: 19 sounds",
-  "A7-Sfx-kit: no sounds.json (0 audio files found); the GitHub repository was empty when this skill was built"
+  "duplicates hidden (same SHA-1 as an earlier entry): 2"
  ],
- "count": 467,
+ "count": 492,
  "sounds": [
   {
    "id": "sfxkit:whoosh-fast-hard",
@@ -51,7 +54,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "0a9620221e3d90a7b15b92a0240c395b097ef80f"
   },
   {
    "id": "sfxkit:whoosh-fast-medium",
@@ -90,7 +94,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "137bcb1ce5a8d8c4644f69837f2c62fbb85378b4"
   },
   {
    "id": "sfxkit:whoosh-fast-soft",
@@ -129,7 +134,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "50c45f576081b0f82f589becb6ac58773808fcc3"
   },
   {
    "id": "sfxkit:whoosh-medium-hard",
@@ -169,7 +175,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "dd212194b6969c11f0fd87439f5259595727518a"
   },
   {
    "id": "sfxkit:whoosh-medium-medium",
@@ -209,7 +216,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "47ccfb23547cb57f6948c1d13874d530575375c6"
   },
   {
    "id": "sfxkit:whoosh-medium-soft",
@@ -248,7 +256,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "86eea90f9ed0ebbaa86b9eb37fa0bf31f9827013"
   },
   {
    "id": "sfxkit:whoosh-slow-hard",
@@ -287,7 +296,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "ee6b264de9f62a85cc3249386d010f6da26c2776"
   },
   {
    "id": "sfxkit:whoosh-slow-medium",
@@ -325,7 +335,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "27b75b4d86ff9db0ee6c6ccff7b29efe2be00556"
   },
   {
    "id": "sfxkit:whoosh-slow-soft",
@@ -363,7 +374,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "35a462f704aeb8d52ea7b8191fdbdbfb3e6ed116"
   },
   {
    "id": "sfxkit:swish-hard",
@@ -398,7 +410,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "ec0b0d4aa0a3a20dc6d62b167fa3f2a482746262"
   },
   {
    "id": "sfxkit:swish-medium",
@@ -433,7 +446,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "5d5534de6c5e11bf31585349b3b46ea9637f7caa"
   },
   {
    "id": "sfxkit:swish-soft",
@@ -468,7 +482,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "17445a1ab12281afbe2bdad4ec57ba5005931ed6"
   },
   {
    "id": "sfxkit:zip-in-hard",
@@ -505,7 +520,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "whooshes"
-   ]
+   ],
+   "sha1": "155b12d7eb3d69336ae019bb0197879c94c971f4"
   },
   {
    "id": "sfxkit:zip-in-medium",
@@ -543,7 +559,8 @@
     "cinematic_impacts",
     "whooshes",
     "risers"
-   ]
+   ],
+   "sha1": "3e82c4cb6efbfec5704cca708742b694f6878171"
   },
   {
    "id": "sfxkit:zip-in-soft",
@@ -580,7 +597,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "whooshes"
-   ]
+   ],
+   "sha1": "2689daa4e5fc9d6e939b673d6f8e3ef648a4399e"
   },
   {
    "id": "sfxkit:zip-out-hard",
@@ -616,7 +634,8 @@
    "lufs": -18,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "48411b9bedda2905ce9b64cd3d300756a62d6cb0"
   },
   {
    "id": "sfxkit:zip-out-medium",
@@ -652,7 +671,8 @@
    "lufs": -21,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "e3f4a7921c1c65f5e40fe6df192101b6794dd811"
   },
   {
    "id": "sfxkit:zip-out-soft",
@@ -688,7 +708,8 @@
    "lufs": -24,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "3e6ae3fcac52ed9667188277c31c7c73f5c7225f"
   },
   {
    "id": "sfxkit:swipe-fast-firm",
@@ -726,7 +747,8 @@
    "lufs": -24.5,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "7a3feeb381c8043bd5a3c1d31d099b73ee5d1f16"
   },
   {
    "id": "sfxkit:swipe-fast-soft",
@@ -764,7 +786,8 @@
    "lufs": -27,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "e8286ee0b5df051ff48dd871d6cec5dc219cdd8e"
   },
   {
    "id": "sfxkit:swipe-medium-firm",
@@ -802,7 +825,8 @@
    "lufs": -24.5,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "8429c73ed8bc50bd042713f6e1083a470dcd40d3"
   },
   {
    "id": "sfxkit:swipe-medium-soft",
@@ -840,7 +864,8 @@
    "lufs": -27,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "a109261b697933c573347d2d2c3227417bb71863"
   },
   {
    "id": "sfxkit:swipe-slow-firm",
@@ -878,7 +903,8 @@
    "lufs": -24.5,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "293b1d2f9ee1060fb6959e298e3efc3d68313c12"
   },
   {
    "id": "sfxkit:swipe-slow-soft",
@@ -916,7 +942,8 @@
    "lufs": -27,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "5c23b47acaaa2832c9077d5d5fc93bb23e62215d"
   },
   {
    "id": "sfxkit:reverse-whoosh-long-soft",
@@ -958,7 +985,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "013d6753f4589cc0f29a8f5a6542184ef6a21c31"
   },
   {
    "id": "sfxkit:reverse-whoosh-long-strong",
@@ -1000,7 +1028,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "3ebed722e21255b35834992ef2ed1e1ad3e34250"
   },
   {
    "id": "sfxkit:reverse-whoosh-medium-soft",
@@ -1042,7 +1071,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "1686bdbd35c4fa6e69854226f35b0d0427d6dee7"
   },
   {
    "id": "sfxkit:reverse-whoosh-medium-strong",
@@ -1084,7 +1114,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "ef47e9a71af0bc3fef56957337217c6a3d0779e5"
   },
   {
    "id": "sfxkit:reverse-whoosh-short-soft",
@@ -1126,7 +1157,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "6f56cf22194652ca7169ccf8b82855301ede835b"
   },
   {
    "id": "sfxkit:reverse-whoosh-short-strong",
@@ -1168,7 +1200,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "a9920bbb20269eaa3a11c555dfc071082436230f"
   },
   {
    "id": "sfxkit:faller-1s-soft",
@@ -1205,7 +1238,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "dabbebbac7f652565d9538895491849900a469fb"
   },
   {
    "id": "sfxkit:faller-1s-strong",
@@ -1242,7 +1276,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "0dcaf51a2f667145043bff664999b236f7a2ef0a"
   },
   {
    "id": "sfxkit:faller-2s-soft",
@@ -1279,7 +1314,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "2280934119c3d6e6df01a94354121646c767bb0f"
   },
   {
    "id": "sfxkit:faller-2s-strong",
@@ -1316,7 +1352,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "f2a4d56118fcb6a454b7e9b8dbe27534c071c493"
   },
   {
    "id": "sfxkit:faller-4s-soft",
@@ -1353,7 +1390,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "3d6bb440d9a255a95b7f833d4a7b64bca18a3ce8"
   },
   {
    "id": "sfxkit:faller-4s-strong",
@@ -1390,7 +1428,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "9d1bd7c2657003c15f0e4c63dccb0d31bbbb1fc1"
   },
   {
    "id": "sfxkit:riser-1s-soft",
@@ -1427,7 +1466,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "78d2ba45a3c0f8a5d5d7e0a03b897cf83fb2b74a"
   },
   {
    "id": "sfxkit:riser-1s-strong",
@@ -1464,7 +1504,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "37b9273e8a6a6e1c7afbddf3eabae5642b3ba688"
   },
   {
    "id": "sfxkit:riser-2s-soft",
@@ -1501,7 +1542,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "27c004aa8c91d39c84589a17c7a19eda1af8eb60"
   },
   {
    "id": "sfxkit:riser-2s-strong",
@@ -1538,7 +1580,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "dd30f36ef4710ac20c933338773b3dadf6b0cdfc"
   },
   {
    "id": "sfxkit:riser-4s-soft",
@@ -1575,7 +1618,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "43ac717d702cbbc7069f67ba61983174ffee6e17"
   },
   {
    "id": "sfxkit:riser-4s-strong",
@@ -1612,7 +1656,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "d0f7f61f469540a4cd0f6824c6e08e7ab0b28c03"
   },
   {
    "id": "sfxkit:move-bounce",
@@ -1644,7 +1689,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "bff24f6ee043994119672aede7db3b292f294de1"
   },
   {
    "id": "sfxkit:move-spin",
@@ -1676,7 +1722,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "dba87eaf352dd7ad2bfbd12ef243944d531aa17d"
   },
   {
    "id": "sfxkit:move-spring",
@@ -1708,7 +1755,8 @@
    "lufs": -24,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "3517d8848ae7c17f7e59a1948ca4293969160894"
   },
   {
    "id": "sfxkit:move-zoom-in",
@@ -1742,7 +1790,8 @@
    "lufs": -22,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "1e32dfd49b8e5b26cc177bc2b993298a886daaa8"
   },
   {
    "id": "sfxkit:move-zoom-out",
@@ -1776,7 +1825,8 @@
    "lufs": -22,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6e7832944564d0ad0f0c5553b4690b78f7ac5d9a"
   },
   {
    "id": "sfxkit:impact-deep-firm",
@@ -1816,7 +1866,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "ca68387e6b38d27b10217ef8456c8f7b74e761e1"
   },
   {
    "id": "sfxkit:impact-deep-hard",
@@ -1857,7 +1908,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "c26df6642e13bd8c2a3affacfd46b2715029b199"
   },
   {
    "id": "sfxkit:impact-deep-soft",
@@ -1898,7 +1950,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "2348304c0154fef1979fdc72506fce4496cf070d"
   },
   {
    "id": "sfxkit:impact-heavy-firm",
@@ -1934,7 +1987,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "12a2356c178e8773b86c34623ec32f42cc4bdf99"
   },
   {
    "id": "sfxkit:impact-heavy-hard",
@@ -1971,7 +2025,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "340d1a140649d5046d7fddd7275c0ec693fe117b"
   },
   {
    "id": "sfxkit:impact-heavy-soft",
@@ -2008,7 +2063,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "e14924d6f92298944ca3e945572dc54cd522f9fc"
   },
   {
    "id": "sfxkit:impact-light-firm",
@@ -2044,7 +2100,8 @@
    "lufs": -25,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "8bdb917887a4a9beef5e4b7dbc3b357a2fbd91ea"
   },
   {
    "id": "sfxkit:impact-light-hard",
@@ -2082,7 +2139,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "mechanical"
-   ]
+   ],
+   "sha1": "68ba4d5febdbf5825395cf223c0010d83659693c"
   },
   {
    "id": "sfxkit:impact-light-soft",
@@ -2119,7 +2177,8 @@
    "lufs": -25,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "46a9feab5160a5269e163574fb7f3a088a9befe6"
   },
   {
    "id": "sfxkit:impact-medium-firm",
@@ -2155,7 +2214,8 @@
    "lufs": -22,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "13204b61b02d86378698d121f5cd0ec8f5af40f7"
   },
   {
    "id": "sfxkit:impact-medium-hard",
@@ -2192,7 +2252,8 @@
    "lufs": -22,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "e9af6b2a5fff7680a9927b064b9ee53884689367"
   },
   {
    "id": "sfxkit:impact-medium-soft",
@@ -2229,7 +2290,8 @@
    "lufs": -22,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "62d06c9e5993ff6951e1681d8ade2676af511d47"
   },
   {
    "id": "sfxkit:cinematic-drum-big",
@@ -2269,7 +2331,8 @@
    "lufs": -20,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "7adb0d3014f4a24df63518c9efcb78876151a069"
   },
   {
    "id": "sfxkit:cinematic-drum-massive",
@@ -2309,7 +2372,8 @@
    "lufs": -17.5,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "1d0cac5fa1d195c366f6edfc66c782de836cb41f"
   },
   {
    "id": "sfxkit:cinematic-metal-big",
@@ -2350,7 +2414,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "industrial_ambience"
-   ]
+   ],
+   "sha1": "ccb4461e14ea97e59ad644dc67659b8308a926ca"
   },
   {
    "id": "sfxkit:cinematic-metal-massive",
@@ -2391,7 +2456,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "industrial_ambience"
-   ]
+   ],
+   "sha1": "f94cfeb315c23ae612be4329232107466a0bc6a6"
   },
   {
    "id": "sfxkit:cinematic-slam-big",
@@ -2431,7 +2497,8 @@
    "lufs": -20,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "b424de5fed9b8530733620e88da3ab0a176a1c7c"
   },
   {
    "id": "sfxkit:cinematic-slam-massive",
@@ -2471,7 +2538,8 @@
    "lufs": -17.5,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "08708c6d4a2bbf1776318375db2fd9f95c67027c"
   },
   {
    "id": "sfxkit:cinematic-thunder-big",
@@ -2511,8 +2579,10 @@
    "lufs": -20,
    "a7_categories": [
     "cinematic_impacts",
-    "industrial_ambience"
-   ]
+    "industrial_ambience",
+    "weather"
+   ],
+   "sha1": "6c18fc13c9dd4a87da222834c05d1e845b566f54"
   },
   {
    "id": "sfxkit:cinematic-thunder-massive",
@@ -2551,8 +2621,10 @@
    "sync_meets": "instant",
    "lufs": -17.5,
    "a7_categories": [
-    "cinematic_impacts"
-   ]
+    "cinematic_impacts",
+    "weather"
+   ],
+   "sha1": "c1721381819beec045a103ab6848635904e2d681"
   },
   {
    "id": "sfxkit:bass-808-long",
@@ -2588,7 +2660,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "474ebcaedd7c1b66e2ea3e766e1aa4847d66118c"
   },
   {
    "id": "sfxkit:bass-808-medium",
@@ -2624,7 +2697,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "25aaff8c14280ff301ce5255b9432d96fb4d884c"
   },
   {
    "id": "sfxkit:bass-808-short",
@@ -2660,7 +2734,8 @@
    "lufs": -19,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "cb3397b1a1f1da4eb75707c82c3daa6a9f8b377b"
   },
   {
    "id": "sfxkit:bass-rumble-long",
@@ -2697,8 +2772,10 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers",
-    "industrial_ambience"
-   ]
+    "industrial_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "d5a33f1c44fbc88ba94e66d951ccebb418e8d2db"
   },
   {
    "id": "sfxkit:bass-rumble-medium",
@@ -2735,8 +2812,11 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers",
-    "industrial_ambience"
-   ]
+    "industrial_ambience",
+    "weather",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "4656a1ab08812f891c5faeb8577200e4486c6e8b"
   },
   {
    "id": "sfxkit:bass-rumble-short",
@@ -2773,8 +2853,10 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers",
-    "industrial_ambience"
-   ]
+    "industrial_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "7565724969dc8652df9f7ad84f65c17e1aa0c4e8"
   },
   {
    "id": "sfxkit:bass-sub-drop-long",
@@ -2811,7 +2893,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers"
-   ]
+   ],
+   "sha1": "120b870ec0d32dbade2b925526c14071bd3f3fa9"
   },
   {
    "id": "sfxkit:bass-sub-drop-medium",
@@ -2848,7 +2931,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers"
-   ]
+   ],
+   "sha1": "c41465d8cd0e2d1ba6a231ccff313c83f792f430"
   },
   {
    "id": "sfxkit:bass-sub-drop-short",
@@ -2885,7 +2969,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers"
-   ]
+   ],
+   "sha1": "054172f1e8067f81d0f3730613da3ef4a7508450"
   },
   {
    "id": "sfxkit:boom-drop-medium",
@@ -2925,7 +3010,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "9c4f788eaffa8ebc9a34f58f2bb11fd7876b56bf"
   },
   {
    "id": "sfxkit:boom-drop-soft",
@@ -2965,7 +3051,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "d5f9e251d2633595ea6a7db91a071e21f867c1b0"
   },
   {
    "id": "sfxkit:boom-drop-strong",
@@ -3007,7 +3094,8 @@
     "risers",
     "industrial_ambience",
     "transitions"
-   ]
+   ],
+   "sha1": "60699ef552f8bfb4717253e41b53b9c92100f37f"
   },
   {
    "id": "sfxkit:boom-hit-medium",
@@ -3044,7 +3132,8 @@
    "lufs": -24.5,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "fe1f9e654c424cf4513e94139740f4ad417a2c47"
   },
   {
    "id": "sfxkit:boom-hit-soft",
@@ -3081,7 +3170,8 @@
    "lufs": -27,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "5c0fdcc389969274f8200696b6174c78c13304f9"
   },
   {
    "id": "sfxkit:boom-hit-strong",
@@ -3119,7 +3209,8 @@
    "lufs": -22,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "f58d7b257f04f4485d6f0cf8af8b71a57ebb2104"
   },
   {
    "id": "sfxkit:pop-large-bubble",
@@ -3153,7 +3244,8 @@
    "lufs": -20,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "97d81d17e3e7a1102004b9076da96b7454e7c0dd"
   },
   {
    "id": "sfxkit:pop-large-in",
@@ -3187,7 +3279,8 @@
    "lufs": -20,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a74e469270a396dde28cee6b14e8b82ef9554b75"
   },
   {
    "id": "sfxkit:pop-large-out",
@@ -3221,7 +3314,8 @@
    "lufs": -20,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "3dcaac20e717fa207b98125d14102186bf0a9145"
   },
   {
    "id": "sfxkit:pop-medium-bubble",
@@ -3254,7 +3348,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "837ebf1c9f87169a5831c5774d4401839d730e8f"
   },
   {
    "id": "sfxkit:pop-medium-in",
@@ -3287,7 +3382,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "700cc020c000dd8125bfb3681579772ce2905dec"
   },
   {
    "id": "sfxkit:pop-medium-out",
@@ -3320,7 +3416,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "41130d424d164f1792853f84391288038d0620ac"
   },
   {
    "id": "sfxkit:pop-small-bubble",
@@ -3355,7 +3452,8 @@
    "a7_categories": [
     "lab_science",
     "water_liquid"
-   ]
+   ],
+   "sha1": "1a380c9a73a4588d401cb898954d18ec66a6b405"
   },
   {
    "id": "sfxkit:pop-small-in",
@@ -3389,7 +3487,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6477991e31a45829904993eafd224758debf4215"
   },
   {
    "id": "sfxkit:pop-small-out",
@@ -3423,7 +3522,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c188b6292e258c192faaf07955b97ed774c574eb"
   },
   {
    "id": "sfxkit:appear-burst",
@@ -3457,7 +3557,8 @@
    "lufs": -21,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "1d1dd9e4d92834d81224d7cebc956edc7a5ad585"
   },
   {
    "id": "sfxkit:appear-dissolve",
@@ -3492,7 +3593,8 @@
    "a7_categories": [
     "lab_science",
     "particles"
-   ]
+   ],
+   "sha1": "8c43d85dc2b2304853c584db41c0b60517f94f59"
   },
   {
    "id": "sfxkit:appear-flip-quick",
@@ -3526,7 +3628,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a16a7d37f8fd30b50f983eec54b5d27abb677876"
   },
   {
    "id": "sfxkit:appear-flip-slow",
@@ -3560,7 +3663,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "9b72737a14cdb7a3661a0d8d52c14cf8b669e0f3"
   },
   {
    "id": "sfxkit:appear-materialise",
@@ -3594,7 +3698,8 @@
    "lufs": -25,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "9a9e51615bf47f1b0ca353f7aa74de13060756a7"
   },
   {
    "id": "sfxkit:appear-poof",
@@ -3628,7 +3733,8 @@
    "lufs": -23,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "300f134d311e18f6b66344ab057edac67d9faf14"
   },
   {
    "id": "sfxkit:transform-deflate",
@@ -3662,7 +3768,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "fd1ef995f969f309af84ee07e74aa3288f6398a8"
   },
   {
    "id": "sfxkit:transform-empty",
@@ -3696,7 +3803,8 @@
    "lufs": -25,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "246baea36d95911afbea58325389386d67275782"
   },
   {
    "id": "sfxkit:transform-fill",
@@ -3731,7 +3839,8 @@
    "a7_categories": [
     "risers",
     "water_liquid"
-   ]
+   ],
+   "sha1": "6579f8fdf3e74d167fac07e6e51dea9f8090ecc4"
   },
   {
    "id": "sfxkit:transform-grow",
@@ -3765,7 +3874,8 @@
    "lufs": -24,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "bfb95aea0960b4a7705fbcbc21e2c414feed24ce"
   },
   {
    "id": "sfxkit:transform-inflate",
@@ -3799,7 +3909,8 @@
    "lufs": -25,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "4c185d1d6a1d3ef8cf9cc531d84b5799df4d45fe"
   },
   {
    "id": "sfxkit:transform-morph",
@@ -3833,7 +3944,8 @@
    "a7_categories": [
     "water_liquid",
     "transitions"
-   ]
+   ],
+   "sha1": "cce45f946e96b22b738ecee917981d974b031312"
   },
   {
    "id": "sfxkit:transform-shrink",
@@ -3866,8 +3978,9 @@
    "sync_meets": "action-start",
    "lufs": -24,
    "a7_categories": [
-    "other"
-   ]
+    "cinematic_atmosphere"
+   ],
+   "sha1": "35743f69a69bbaa19cc89b20209c1286b490c77a"
   },
   {
    "id": "sfxkit:transform-stretch",
@@ -3901,7 +4014,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "5b0242a2f24b87b7f6849af18bdde22e34d2f3ac"
   },
   {
    "id": "sfxkit:click-button-firm",
@@ -3935,7 +4049,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f50da5cbb50fa2aa4da4d56bf8d9d4914b336c07"
   },
   {
    "id": "sfxkit:click-button-medium",
@@ -3969,7 +4084,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a4ca5e404a6e8db126808dccd68f2b30fc7da4af"
   },
   {
    "id": "sfxkit:click-button-soft",
@@ -4003,7 +4119,8 @@
    "lufs": -29,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "ddb309262df00ee6166404976984533ca39edf08"
   },
   {
    "id": "sfxkit:click-clap-firm",
@@ -4037,7 +4154,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d8cca7afaee7f0cc677a10d2f884db4022d7b9f8"
   },
   {
    "id": "sfxkit:click-clap-medium",
@@ -4071,7 +4189,8 @@
    "lufs": -24.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1c1f52d10d90ee07dbc054eb087de281dff856fc"
   },
   {
    "id": "sfxkit:click-clap-soft",
@@ -4105,7 +4224,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "0ee339671c13dda50f8b661813a8bf99af03aa66"
   },
   {
    "id": "sfxkit:click-clip-firm",
@@ -4139,7 +4259,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "3211c7b90727f2c367e9ed51cb3a09ffc64e3f53"
   },
   {
    "id": "sfxkit:click-clip-medium",
@@ -4173,7 +4294,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "538c7a864bd9153b1b9fbb859fd5ef2c507a236b"
   },
   {
    "id": "sfxkit:click-clip-soft",
@@ -4207,7 +4329,8 @@
    "lufs": -29,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "365d0122e2f9cbc0556c69e1921e7aea00a7d6a7"
   },
   {
    "id": "sfxkit:click-hover-firm",
@@ -4242,7 +4365,8 @@
    "lufs": -28,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "be1feadb2ebfd4cc7b641a987e220f693b19adba"
   },
   {
    "id": "sfxkit:click-hover-medium",
@@ -4277,7 +4401,8 @@
    "lufs": -30,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "6e59b6fedd74ff63e6136ecd76caf68b4ba6d788"
   },
   {
    "id": "sfxkit:click-hover-soft",
@@ -4312,7 +4437,8 @@
    "lufs": -32,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ea757c46e345ec30709c7ac7adf14c1d4218e631"
   },
   {
    "id": "sfxkit:click-latch-firm",
@@ -4348,7 +4474,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "a31fcd063b301e98eb591b34bc211ff11fc7fd6a"
   },
   {
    "id": "sfxkit:click-latch-medium",
@@ -4384,7 +4511,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "b27295c13ed23af0fef8619e287a0db6c63aac86"
   },
   {
    "id": "sfxkit:click-latch-soft",
@@ -4420,7 +4548,8 @@
    "lufs": -29,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ae7fc2a23c397ce5e0858493d000ed1bc79ea9c5"
   },
   {
    "id": "sfxkit:click-mouse-firm",
@@ -4455,7 +4584,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "dcc41b8297f1c2ceb68991fe98083caccc48bd09"
   },
   {
    "id": "sfxkit:click-mouse-medium",
@@ -4490,7 +4620,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2dfcfaaa0347b11e67496ca3c675c4a8b4a93869"
   },
   {
    "id": "sfxkit:click-mouse-soft",
@@ -4525,7 +4656,8 @@
    "lufs": -29,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "425eec0c76485cc2004ab2ecb0e4aaad2de1d2d2"
   },
   {
    "id": "sfxkit:click-rocker-firm",
@@ -4561,7 +4693,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "43e049afd58c2ef6139d3bed43f4257b26c67236"
   },
   {
    "id": "sfxkit:click-rocker-medium",
@@ -4597,7 +4730,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "01f41720c728f608621a85853bc42e21a19335f0"
   },
   {
    "id": "sfxkit:click-rocker-soft",
@@ -4633,7 +4767,8 @@
    "lufs": -29,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f3e4de0f37da2ab9c2a4398729cee1b1892695e5"
   },
   {
    "id": "sfxkit:click-snap-firm",
@@ -4668,7 +4803,8 @@
    "a7_categories": [
     "particles",
     "transitions"
-   ]
+   ],
+   "sha1": "af1f01b1ce8b4fe2b303f4f9405cbde08b10342b"
   },
   {
    "id": "sfxkit:click-snap-medium",
@@ -4703,7 +4839,8 @@
    "a7_categories": [
     "particles",
     "transitions"
-   ]
+   ],
+   "sha1": "1fb8d39ad7bea34ca15285976db4b016d8e4e5e1"
   },
   {
    "id": "sfxkit:click-snap-soft",
@@ -4738,7 +4875,8 @@
    "a7_categories": [
     "particles",
     "transitions"
-   ]
+   ],
+   "sha1": "caf36ed9203dd24e141092b546a89cf1b49bbc01"
   },
   {
    "id": "sfxkit:click-tap-firm",
@@ -4773,7 +4911,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "67aeeddbcb005ba841e8581fee906ac5fcf9f902"
   },
   {
    "id": "sfxkit:click-tap-medium",
@@ -4808,7 +4947,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "59765502476bb15c885c14b0674d583f09c6dc38"
   },
   {
    "id": "sfxkit:click-tap-soft",
@@ -4843,7 +4983,8 @@
    "lufs": -29,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "5cb1871cbc61d09a1caca9ef65db20744960d2cb"
   },
   {
    "id": "sfxkit:click-toggle-firm",
@@ -4877,7 +5018,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "3be51a9f277c68ebe4e7884dcbcfd03c78a598dd"
   },
   {
    "id": "sfxkit:click-toggle-medium",
@@ -4911,7 +5053,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "7bb9865f593f4a47980c351da3de0ce80e04914c"
   },
   {
    "id": "sfxkit:click-toggle-off-firm",
@@ -4947,7 +5090,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ba70ead668f5ebcc474905a4b2a45b3311f42b87"
   },
   {
    "id": "sfxkit:click-toggle-off-medium",
@@ -4983,7 +5127,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "39c72a9d305f14caaf89c6b98bb1ad244d6e4c9f"
   },
   {
    "id": "sfxkit:click-toggle-off-soft",
@@ -5019,7 +5164,8 @@
    "lufs": -29,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ebc646c54fa63b29cd795f1f723a7fef6b0dccaf"
   },
   {
    "id": "sfxkit:click-toggle-on-firm",
@@ -5055,7 +5201,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "7173c816771845d0d6f5d65b6a470904ff6729d9"
   },
   {
    "id": "sfxkit:click-toggle-on-medium",
@@ -5091,7 +5238,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "f9a699f8e9364dcdcfd509dff5fd37a0a1257f81"
   },
   {
    "id": "sfxkit:click-toggle-on-soft",
@@ -5128,7 +5276,8 @@
    "a7_categories": [
     "risers",
     "mechanical"
-   ]
+   ],
+   "sha1": "e238a623388b088c11257b76510213a46188f2ea"
   },
   {
    "id": "sfxkit:click-toggle-soft",
@@ -5162,7 +5311,8 @@
    "lufs": -29,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "5bc391e79ac8ccfbb78ecd3d98660702c8e04cb8"
   },
   {
    "id": "sfxkit:keyboard-letter-firm",
@@ -5197,7 +5347,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7122391d290253935309b1794a717795117167bf"
   },
   {
    "id": "sfxkit:keyboard-letter-medium",
@@ -5231,7 +5382,8 @@
    "lufs": -27.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "ba6b4e4f2ecee28edd8e30ca9400bbef9a9393c1"
   },
   {
    "id": "sfxkit:keyboard-letter-soft",
@@ -5265,7 +5417,8 @@
    "lufs": -30,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "da3ec5a48fec5aea5a390e00fe114fb737ccc267"
   },
   {
    "id": "sfxkit:keyboard-return-firm",
@@ -5300,7 +5453,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c1d230153b0632364fce35dc2d99de4fc6e994d3"
   },
   {
    "id": "sfxkit:keyboard-return-medium",
@@ -5334,7 +5488,8 @@
    "lufs": -27.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c43a88f697049950b845cdca5bc914d37960f73a"
   },
   {
    "id": "sfxkit:keyboard-return-soft",
@@ -5368,7 +5523,8 @@
    "lufs": -30,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "bff41f2c80ef349a65206bc56950fc28cc825984"
   },
   {
    "id": "sfxkit:keyboard-space-firm",
@@ -5402,8 +5558,9 @@
    "sync_meets": "instant",
    "lufs": -25,
    "a7_categories": [
-    "other"
-   ]
+    "cinematic_atmosphere"
+   ],
+   "sha1": "f9435351df72bf6878d73452c16b9d076763b674"
   },
   {
    "id": "sfxkit:keyboard-space-medium",
@@ -5436,8 +5593,9 @@
    "sync_meets": "instant",
    "lufs": -27.5,
    "a7_categories": [
-    "other"
-   ]
+    "cinematic_atmosphere"
+   ],
+   "sha1": "c97b1e84c5708cf39abc20b325880b70feea2beb"
   },
   {
    "id": "sfxkit:keyboard-space-soft",
@@ -5470,8 +5628,9 @@
    "sync_meets": "instant",
    "lufs": -30,
    "a7_categories": [
-    "other"
-   ]
+    "cinematic_atmosphere"
+   ],
+   "sha1": "6e3789684a261ac0455a7102dcb609a054b22325"
   },
   {
    "id": "sfxkit:keyboard-typing-quick-long",
@@ -5506,7 +5665,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2b313743cba57ce1a228c82a658202d51e2de288"
   },
   {
    "id": "sfxkit:keyboard-typing-quick-medium",
@@ -5541,7 +5701,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "5d7550814ad30af9cfd81f532114d7a6270c7d9e"
   },
   {
    "id": "sfxkit:keyboard-typing-quick-short",
@@ -5576,7 +5737,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "109daff86ad7fe41e8b5cd07065ef08b817a9dc3"
   },
   {
    "id": "sfxkit:keyboard-typing-steady-long",
@@ -5611,7 +5773,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "021460ae210da61442a6ea2ab924e8e48c215ba1"
   },
   {
    "id": "sfxkit:keyboard-typing-steady-medium",
@@ -5646,7 +5809,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "ad21f37b6e1ecf0329d5fe680597d8222dc2e073"
   },
   {
    "id": "sfxkit:keyboard-typing-steady-short",
@@ -5681,7 +5845,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e171159482505eb2628cd4b5b84a42b2767566fd"
   },
   {
    "id": "sfxkit:writing-chalk-draw",
@@ -5717,7 +5882,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "aa9a7779baf22e5baf6a32e785aaf61fefff0730"
   },
   {
    "id": "sfxkit:writing-chalk-tick",
@@ -5753,7 +5919,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ecc03ee3b68187a11e3485ed2420d74bb9e05901"
   },
   {
    "id": "sfxkit:writing-chalk-write",
@@ -5789,7 +5956,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "47a4e24450406ea342b20a10970cc237cb9ccfc6"
   },
   {
    "id": "sfxkit:writing-eraser",
@@ -5822,7 +5990,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7c02ac2594344ec3a334d414944790b6df2c7b4a"
   },
   {
    "id": "sfxkit:writing-highlighter",
@@ -5855,7 +6024,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f2d895772825a7fbac0e0b3bd6eb4beb8df9933d"
   },
   {
    "id": "sfxkit:writing-marker-draw",
@@ -5891,7 +6061,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e7b9c3898c60a02f98012ebfffa165c10fa93737"
   },
   {
    "id": "sfxkit:writing-marker-tick",
@@ -5927,7 +6098,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "b9115aedbc51c5d913a338737f01339283e98b43"
   },
   {
    "id": "sfxkit:writing-marker-write",
@@ -5963,7 +6135,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f57075a9f687424b7a596d68a35611af273cb394"
   },
   {
    "id": "sfxkit:writing-pen-draw",
@@ -5998,7 +6171,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "91aa18ba39a0a11c0d23e6488fb6e0a08a0fc1f7"
   },
   {
    "id": "sfxkit:writing-pen-tick",
@@ -6033,7 +6207,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "ceb6c3f87c6854fb03a07b12d5d0d66356ef3388"
   },
   {
    "id": "sfxkit:writing-pen-write",
@@ -6068,7 +6243,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "894ed91c140db02c65659131299c5db40434cace"
   },
   {
    "id": "sfxkit:writing-pencil-draw",
@@ -6103,7 +6279,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d205e884381d2528f3028bf9a84cb09ce1df46e2"
   },
   {
    "id": "sfxkit:writing-pencil-tick",
@@ -6138,7 +6315,8 @@
    "lufs": -26,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "717adf0cbac32d6f9d5c398a0e6a9fc13dbf5d05"
   },
   {
    "id": "sfxkit:writing-pencil-write",
@@ -6173,7 +6351,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "be6ca70ebe0cf3b61162a90469fab4b820a0c8d3"
   },
   {
    "id": "sfxkit:writing-scribble",
@@ -6206,7 +6385,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "8c471f20538568fe4f2ae2bb3b26de8b4f00f386"
   },
   {
    "id": "sfxkit:writing-wipe",
@@ -6240,7 +6420,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "18083247e04b7bfec7fd4cd7bd12c406d61ce015"
   },
   {
    "id": "sfxkit:phone-keypad",
@@ -6274,7 +6455,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "4f558c80f9950a399f416958a9e85117d1aa196f"
   },
   {
    "id": "sfxkit:phone-ring-classic",
@@ -6307,7 +6489,8 @@
    "lufs": -22,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1e6acbe3de53302c387e398c5bcff7a5dee505ba"
   },
   {
    "id": "sfxkit:phone-ring-modern",
@@ -6340,7 +6523,8 @@
    "lufs": -22,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1c6213bcbd7ddab2743383c94acd450cbcbdf92b"
   },
   {
    "id": "sfxkit:phone-vibrate-hand",
@@ -6375,7 +6559,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6f675f5c51c069e73d38787c85b63c80bdf6e5ee"
   },
   {
    "id": "sfxkit:phone-vibrate-table",
@@ -6410,7 +6595,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c6c0fb16305270d64034b16d0587fdc05660b8b9"
   },
   {
    "id": "sfxkit:mechanical-latch-heavy",
@@ -6443,7 +6629,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "816d0cf3f2043e6f26f66407a28cdf45f84c4095"
   },
   {
    "id": "sfxkit:mechanical-latch-light",
@@ -6476,7 +6663,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "33ad4456f56acb931e9c9c2f05d4f11776158613"
   },
   {
    "id": "sfxkit:mechanical-lock-heavy",
@@ -6510,7 +6698,8 @@
    "a7_categories": [
     "mechanical",
     "lab_science"
-   ]
+   ],
+   "sha1": "94f3422552f8077aae13315ee03315b575a0ffc4"
   },
   {
    "id": "sfxkit:mechanical-lock-light",
@@ -6544,7 +6733,8 @@
    "a7_categories": [
     "mechanical",
     "lab_science"
-   ]
+   ],
+   "sha1": "1a632cf0277e9853f01fa260c3da0f3d5d4fda6b"
   },
   {
    "id": "sfxkit:mechanical-ratchet-heavy",
@@ -6577,7 +6767,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "690085d9895bc8bfdacc194ab31e5e169f40d463"
   },
   {
    "id": "sfxkit:mechanical-ratchet-light",
@@ -6610,7 +6801,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "437e777c7d9f11089972b5e66cc421c47221ce7f"
   },
   {
    "id": "sfxkit:mechanical-shutter-heavy",
@@ -6644,7 +6836,8 @@
    "a7_categories": [
     "mechanical",
     "transitions"
-   ]
+   ],
+   "sha1": "719d5531d0af26fd5e00dd32b3160feac5f2b606"
   },
   {
    "id": "sfxkit:mechanical-shutter-light",
@@ -6678,7 +6871,8 @@
    "a7_categories": [
     "mechanical",
     "transitions"
-   ]
+   ],
+   "sha1": "91ce5cf0a17bb45e09276dc69afb817344ee47c2"
   },
   {
    "id": "sfxkit:mechanical-slider-heavy",
@@ -6711,7 +6905,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "13fb7702a1c99969af64ea51f50f1eb4ac978667"
   },
   {
    "id": "sfxkit:mechanical-slider-light",
@@ -6744,7 +6939,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "e776bdb0b9e9ed217e3e83645118c42d2833fa2a"
   },
   {
    "id": "sfxkit:mechanical-switch-heavy",
@@ -6777,7 +6973,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "61072df50068550620ead371856f213289047711"
   },
   {
    "id": "sfxkit:mechanical-switch-light",
@@ -6810,7 +7007,8 @@
    "lufs": -25,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "0a6db7288c051e1797e1e05681aee3375df42397"
   },
   {
    "id": "sfxkit:foley-card-slide",
@@ -6844,7 +7042,8 @@
    "lufs": -25,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "72161320c272ca4d52aef1b4981ecd7117767696"
   },
   {
    "id": "sfxkit:foley-card-touch",
@@ -6878,7 +7077,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1fb8fa7a9d10c94b5bd04a34be4b40e442a0fdf4"
   },
   {
    "id": "sfxkit:foley-fabric-slide",
@@ -6912,7 +7112,8 @@
    "lufs": -25,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "5cad95cba7c53ca2f9657890d54a22e12b7d93a0"
   },
   {
    "id": "sfxkit:foley-fabric-touch",
@@ -6946,7 +7147,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2f034c72992782161f781a1c962e2d9564a1e737"
   },
   {
    "id": "sfxkit:foley-glass-slide",
@@ -6980,7 +7182,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "88a2475c590e5a570a46221bcfcaf561f0e51c8a"
   },
   {
    "id": "sfxkit:foley-glass-touch",
@@ -7015,7 +7218,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e0e0eaacd6706b31d0f0643c291bd5bc643cdfce"
   },
   {
    "id": "sfxkit:foley-paper-slide",
@@ -7049,7 +7253,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "5b429745c948f418f9ef356960ee52a042490d7f"
   },
   {
    "id": "sfxkit:foley-paper-touch",
@@ -7083,7 +7288,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "314e1cf2adf912c77eb78aa96be36355cff92dee"
   },
   {
    "id": "sfxkit:foley-plastic-slide",
@@ -7117,7 +7323,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f88daf2aa942bb0db2f1535a61a891bacbef3fd2"
   },
   {
    "id": "sfxkit:foley-plastic-touch",
@@ -7151,7 +7358,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "124269a4f01308264f1058ab1ca25f67387dc06c"
   },
   {
    "id": "sfxkit:foley-wood-slide",
@@ -7185,7 +7393,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "77864ee4e784449a8f02412324fb89919ad3e0d4"
   },
   {
    "id": "sfxkit:foley-wood-touch",
@@ -7219,7 +7428,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b3c83949744dbbdd2d3b67094c34267b4024ba0d"
   },
   {
    "id": "sfxkit:props-book-close",
@@ -7252,7 +7462,8 @@
    "lufs": -24,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "47f202cf36bfab141689a43901282b0717ac89f8"
   },
   {
    "id": "sfxkit:props-box-open",
@@ -7285,7 +7496,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "062bd7c325d192058477dae8edd0880a91503a49"
   },
   {
    "id": "sfxkit:props-doorbell",
@@ -7318,7 +7530,8 @@
    "lufs": -22,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b5d6694950288a4f92ebb21bbc1c62f60b1eaa42"
   },
   {
    "id": "sfxkit:props-drip",
@@ -7352,7 +7565,8 @@
    "lufs": -26,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "2809987cb66a97d6b653f5025f621c7f66ac3743"
   },
   {
    "id": "sfxkit:props-page-turn",
@@ -7385,7 +7599,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e21cc62131b9671f5c0c5d3305c6ba12af830a1d"
   },
   {
    "id": "sfxkit:props-scissors",
@@ -7418,7 +7633,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a91f8b4cfd52462eecf02292ce979d386a2b3daf"
   },
   {
    "id": "sfxkit:props-shop-bell",
@@ -7451,7 +7667,8 @@
    "lufs": -23,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "544c5e55651da049037233bfdc9895a7103b92c3"
   },
   {
    "id": "sfxkit:props-splash",
@@ -7485,7 +7702,8 @@
    "lufs": -23,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "362b0d0465fb4c7dc5d40b5f2fe2c422af960d6c"
   },
   {
    "id": "sfxkit:props-tape",
@@ -7518,7 +7736,8 @@
    "lufs": -24,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "08b9bcb2dc23ec74f7a6c122153c581b29ad929d"
   },
   {
    "id": "sfxkit:props-zip",
@@ -7551,7 +7770,8 @@
    "lufs": -25,
    "a7_categories": [
     "whooshes"
-   ]
+   ],
+   "sha1": "4c570e3be21976f68082828bbdd58379ef130666"
   },
   {
    "id": "sfxkit:notification-alert-clear",
@@ -7587,7 +7807,8 @@
    "lufs": -21,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "344092083741ab2fcb8f4c09c9cf462b0a1bafc5"
   },
   {
    "id": "sfxkit:notification-alert-soft",
@@ -7623,7 +7844,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c5af8511d7bd56555437e859c146136373e31f8e"
   },
   {
    "id": "sfxkit:notification-attention-clear",
@@ -7659,7 +7881,8 @@
    "lufs": -21,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "aa9915c74906ee1c6f9a65f36a32f5003d2df229"
   },
   {
    "id": "sfxkit:notification-attention-soft",
@@ -7695,7 +7918,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7b28a197ab183bd3714cfcdc78a7dcbe20a42f1c"
   },
   {
    "id": "sfxkit:notification-error-clear",
@@ -7731,7 +7955,8 @@
    "lufs": -21,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a3cb9feb16fe1c64ff09afa2b8b00c966674790b"
   },
   {
    "id": "sfxkit:notification-error-soft",
@@ -7767,7 +7992,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "8a9972cad7816b2e34732ee1eab7b130349fded8"
   },
   {
    "id": "sfxkit:notification-failure-deflate",
@@ -7803,7 +8029,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7d70b7ecab19ce5c759960093c21bad82165067e"
   },
   {
    "id": "sfxkit:notification-failure-fall",
@@ -7839,7 +8066,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "ea3d14d91ca7eb854798e853c2eb61bd02ad8e50"
   },
   {
    "id": "sfxkit:notification-failure-knock",
@@ -7875,7 +8103,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "771b91f98c2ecd6e41fb39cd4229ab7e1e75e524"
   },
   {
    "id": "sfxkit:notification-failure-low",
@@ -7911,7 +8140,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "fac2c9762a23a35cb2af18b7a6d4deacc9ed8aa7"
   },
   {
    "id": "sfxkit:notification-failure-minor",
@@ -7947,7 +8177,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d23b5db1e0218490bbe91dce4b596f0849927edc"
   },
   {
    "id": "sfxkit:notification-failure-pluck",
@@ -7983,7 +8214,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "50d2658978ace1d65933d08429c47dd3fec96b32"
   },
   {
    "id": "sfxkit:notification-failure-thud",
@@ -8019,7 +8251,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "ee0155d8ba66617879697c245e37a03d981dc3e9"
   },
   {
    "id": "sfxkit:notification-failure-wobble",
@@ -8055,7 +8288,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "df6148e599039ecaf2e47caf75a7df1a53e15dad"
   },
   {
    "id": "sfxkit:notification-message-in-clear",
@@ -8091,7 +8325,8 @@
    "lufs": -21,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "9600a71951fcc01ae899e0e0fe0f7051b29a83da"
   },
   {
    "id": "sfxkit:notification-message-in-soft",
@@ -8127,7 +8362,8 @@
    "lufs": -24,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "44352a39a5d713e31b6bdadf22215afe49265a72"
   },
   {
    "id": "sfxkit:notification-message-out-clear",
@@ -8163,7 +8399,8 @@
    "lufs": -21,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "642ae9b54a428e1e3fdd405a076c950959e87390"
   },
   {
    "id": "sfxkit:notification-message-out-soft",
@@ -8199,7 +8436,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e9c7a862ce7664a7a737f5c0f4546721888c0652"
   },
   {
    "id": "sfxkit:notification-success-bubble",
@@ -8235,7 +8473,8 @@
    "a7_categories": [
     "mechanical",
     "water_liquid"
-   ]
+   ],
+   "sha1": "4847e47cf1c961f65af7e73a137a81b064425bc5"
   },
   {
    "id": "sfxkit:notification-success-chime",
@@ -8271,7 +8510,8 @@
    "a7_categories": [
     "risers",
     "mechanical"
-   ]
+   ],
+   "sha1": "2f8dd94c0df9da909b88d62843879bdf3de8b744"
   },
   {
    "id": "sfxkit:notification-success-clear",
@@ -8308,7 +8548,8 @@
    "a7_categories": [
     "risers",
     "mechanical"
-   ]
+   ],
+   "sha1": "52e092c769a420265e26ea54355873e9910b0f3d"
   },
   {
    "id": "sfxkit:notification-success-ding-ding",
@@ -8343,7 +8584,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "e52032ad9c31edce965f35010aa38c76ea14dec4"
   },
   {
    "id": "sfxkit:notification-success-fanfare",
@@ -8378,7 +8620,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "29d7c50d0545faa46d477bdbd25e98eb70d2f254"
   },
   {
    "id": "sfxkit:notification-success-flourish",
@@ -8413,7 +8656,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "2d2114598ba0fe57a99b9f770533a274f8a4bfd9"
   },
   {
    "id": "sfxkit:notification-success-pluck",
@@ -8449,7 +8693,8 @@
    "a7_categories": [
     "risers",
     "mechanical"
-   ]
+   ],
+   "sha1": "ad905006cd5676f4b65345118534535cf2291f4e"
   },
   {
    "id": "sfxkit:notification-success-soft",
@@ -8486,7 +8731,8 @@
    "a7_categories": [
     "risers",
     "mechanical"
-   ]
+   ],
+   "sha1": "f78d326c0d747bd672953dba08dd6c32f848a2df"
   },
   {
    "id": "sfxkit:notification-success-sparkle",
@@ -8522,7 +8768,8 @@
    "a7_categories": [
     "mechanical",
     "particles"
-   ]
+   ],
+   "sha1": "67a6297119c3c04597c93d17f43aaef6e8e1085d"
   },
   {
    "id": "sfxkit:notification-success-warm",
@@ -8557,7 +8804,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "60568cb2d527cf4e3a2d9a13fe989137dd40e982"
   },
   {
    "id": "sfxkit:tone-ding-high",
@@ -8592,7 +8840,8 @@
    "lufs": -23,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "2f6dc4ce1d960401240e3e5e84dff11f96d46015"
   },
   {
    "id": "sfxkit:tone-ding-low",
@@ -8627,7 +8876,8 @@
    "lufs": -23,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "fc574c8d10a965a5f31e6ad0df2be5c4180885f0"
   },
   {
    "id": "sfxkit:tone-ding-mid",
@@ -8662,7 +8912,8 @@
    "lufs": -23,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "dfef95b7f76e03bad5a399f6a6d599d9adfd8d7b"
   },
   {
    "id": "sfxkit:tone-step-1",
@@ -8698,7 +8949,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "23a893f7b449bbf9eacbd1c1b8648ee7a6cf0c0c"
   },
   {
    "id": "sfxkit:tone-step-2",
@@ -8734,7 +8986,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "672f0bb2dd5330ed2df5057dc827fad86bdfd091"
   },
   {
    "id": "sfxkit:tone-step-3",
@@ -8770,7 +9023,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b0018349597ff171815d6d3fe1d0be6d1427d424"
   },
   {
    "id": "sfxkit:tone-step-4",
@@ -8806,7 +9060,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b763e538c7f013a7ac063d4c9a0ed9c4c9ac8392"
   },
   {
    "id": "sfxkit:tone-step-5",
@@ -8842,7 +9097,8 @@
    "lufs": -26,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "66c26b798e0f7f35242338c8793072a47952fc48"
   },
   {
    "id": "sfxkit:shimmer-long-bright",
@@ -8879,7 +9135,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "477c92e189c2080d96c3da58f563ea8524eca96f"
   },
   {
    "id": "sfxkit:shimmer-long-soft",
@@ -8917,7 +9174,8 @@
    "a7_categories": [
     "mechanical",
     "particles"
-   ]
+   ],
+   "sha1": "e2a08a5f98c8153b119826b7097dfeff104e015c"
   },
   {
    "id": "sfxkit:shimmer-long-sparkle",
@@ -8953,7 +9211,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "b20e7d10bd3acd940fe6fa6ef8eee0f12997bd80"
   },
   {
    "id": "sfxkit:shimmer-medium-bright",
@@ -8989,7 +9248,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "d371d23f91a6ba29a5bcd535772af8b7a226d1db"
   },
   {
    "id": "sfxkit:shimmer-medium-soft",
@@ -9026,7 +9286,8 @@
    "a7_categories": [
     "mechanical",
     "particles"
-   ]
+   ],
+   "sha1": "9324f9c9572dfa69f1df82708c83d78253943889"
   },
   {
    "id": "sfxkit:shimmer-medium-sparkle",
@@ -9061,7 +9322,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "2831a0bcd3223f4413e3c9db43357dfbd9e3e599"
   },
   {
    "id": "sfxkit:shimmer-short-bright",
@@ -9097,7 +9359,8 @@
    "lufs": -23.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "df49365436bb2a8c146975482905568a396a192e"
   },
   {
    "id": "sfxkit:shimmer-short-soft",
@@ -9134,7 +9397,8 @@
    "a7_categories": [
     "mechanical",
     "particles"
-   ]
+   ],
+   "sha1": "cdc7e56e1d12c6404b082c079115719cf08c42a4"
   },
   {
    "id": "sfxkit:shimmer-short-sparkle",
@@ -9169,7 +9433,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "a12dcac98fe96266c8527ee6130d83bafb23eb94"
   },
   {
    "id": "sfxkit:sting-airy-long",
@@ -9208,7 +9473,8 @@
    "lufs": -24,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "3905e3087f6db1ad9eb7344d72d19ccf1a302323"
   },
   {
    "id": "sfxkit:sting-airy-short",
@@ -9247,7 +9513,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "98175bfca352c2a51f527e275d5dcf4c2998742d"
   },
   {
    "id": "sfxkit:sting-bold-long",
@@ -9288,7 +9555,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers"
-   ]
+   ],
+   "sha1": "1489032cd7ea0d96068569c114af7c3c0b1aaaa6"
   },
   {
    "id": "sfxkit:sting-bold-short",
@@ -9328,7 +9596,8 @@
    "lufs": -20.5,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "90296c4b45cbb29baf308cda1d75360509b518b6"
   },
   {
    "id": "sfxkit:sting-bright-long",
@@ -9368,7 +9637,8 @@
    "a7_categories": [
     "risers",
     "particles"
-   ]
+   ],
+   "sha1": "bfd641b5a0f365a1d9e31e75ca2f3f34459b226f"
   },
   {
    "id": "sfxkit:sting-bright-short",
@@ -9407,7 +9677,8 @@
    "lufs": -22,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "1c698705d783034bae4128c09f2053baa091e824"
   },
   {
    "id": "sfxkit:sting-minimal-long",
@@ -9446,7 +9717,8 @@
    "lufs": -24,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "e7715aebcb0bea585c2d3aaac01760d7885c1a19"
   },
   {
    "id": "sfxkit:sting-minimal-short",
@@ -9485,7 +9757,8 @@
    "lufs": -24,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "243723c81ab1e129dca0d34229b342eb2456f3d5"
   },
   {
    "id": "sfxkit:sting-playful-long",
@@ -9524,7 +9797,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "52690137db2950c345652311bba91acd8bf1a779"
   },
   {
    "id": "sfxkit:sting-playful-short",
@@ -9563,7 +9837,8 @@
    "lufs": -22.5,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "51b4245b79bd458a3c86c8adc022ef1487bca105"
   },
   {
    "id": "sfxkit:sting-tech-long",
@@ -9604,7 +9879,8 @@
     "risers",
     "lab_science",
     "particles"
-   ]
+   ],
+   "sha1": "83d061d33d26e107b4889cd275a7522c687cb550"
   },
   {
    "id": "sfxkit:sting-tech-short",
@@ -9644,7 +9920,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "816da11345eba2db2dfd7a4b8ad3789350e40899"
   },
   {
    "id": "sfxkit:sting-warm-long",
@@ -9683,7 +9960,8 @@
    "lufs": -23,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "7d2e93273f133487fc66a5e464091d5b2a0be9a9"
   },
   {
    "id": "sfxkit:sting-warm-short",
@@ -9722,7 +10000,8 @@
    "lufs": -23,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f6b4e9856f5b58a5432558de8e9de18d5a91f4e0"
   },
   {
    "id": "sfxkit:celebration-applause-big",
@@ -9758,8 +10037,9 @@
    "sync_meets": "action-start",
    "lufs": -22,
    "a7_categories": [
-    "other"
-   ]
+    "city_urban"
+   ],
+   "sha1": "309fc7eb0f8df4953dce2761f748c3daaeae9806"
   },
   {
    "id": "sfxkit:celebration-applause-small",
@@ -9795,8 +10075,9 @@
    "sync_meets": "action-start",
    "lufs": -24,
    "a7_categories": [
-    "other"
-   ]
+    "city_urban"
+   ],
+   "sha1": "639ed655cb33e4c7e0ddd178b5fc1257b4fcdb44"
   },
   {
    "id": "sfxkit:celebration-confetti",
@@ -9830,7 +10111,8 @@
    "lufs": -27,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c241008ff62b5707b3752604b7f7762b5e175a6e"
   },
   {
    "id": "sfxkit:celebration-fireworks",
@@ -9864,7 +10146,8 @@
    "lufs": -20,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "7235ffff8e6abbf7ae7c237e7ee06cfb16c9aec3"
   },
   {
    "id": "sfxkit:celebration-popper",
@@ -9898,7 +10181,8 @@
    "lufs": -21,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "88e82b1c3e4e53aba0d6b405826bdf3fd35f583a"
   },
   {
    "id": "sfxkit:time-alarm",
@@ -9931,7 +10215,8 @@
    "lufs": -21,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "29f9a0c71fb65751b54a1db1b6fd4e24c545c834"
   },
   {
    "id": "sfxkit:time-clock",
@@ -9962,7 +10247,8 @@
    "lufs": -27,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "113ccb4d5a3b75b3f7e43228f789790c803cce52"
   },
   {
    "id": "sfxkit:time-clock-fast",
@@ -9994,8 +10280,10 @@
    "lufs": -25,
    "a7_categories": [
     "risers",
-    "mechanical"
-   ]
+    "mechanical",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "18e2272ea665a61ecd0d7035de45bfbfb6780e3a"
   },
   {
    "id": "sfxkit:time-countdown",
@@ -10030,7 +10318,8 @@
    "a7_categories": [
     "mechanical",
     "lab_science"
-   ]
+   ],
+   "sha1": "e7e63086bbe870f49734b025acc68071dac6d0cd"
   },
   {
    "id": "sfxkit:time-stopwatch",
@@ -10062,7 +10351,8 @@
    "lufs": -26,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "dcf645099f094c544c9b7161fc745d42f3870c4f"
   },
   {
    "id": "sfxkit:time-timer",
@@ -10094,7 +10384,8 @@
    "lufs": -22,
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "db6a2b6c2c2316369d8d3113c535b543a7bd4eee"
   },
   {
    "id": "sfxkit:money-card-tap",
@@ -10127,7 +10418,8 @@
    "lufs": -24,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "d27cebeddbe2f97c2bd9f72b521ca3607132743a"
   },
   {
    "id": "sfxkit:money-coin-drop",
@@ -10161,7 +10453,8 @@
    "lufs": -24,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "ab747a66b7553e46dbe48e1a35735080d4e94d7d"
   },
   {
    "id": "sfxkit:money-coin-spin",
@@ -10195,7 +10488,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1265f5bd5d9b56758681c84a7b54949bfcd560f0"
   },
   {
    "id": "sfxkit:money-coin-stack",
@@ -10229,7 +10523,8 @@
    "lufs": -25,
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "e6ec940ef5246d1ab85cff4851b1be12381b44f0"
   },
   {
    "id": "sfxkit:money-coins-pour",
@@ -10263,7 +10558,8 @@
    "lufs": -23,
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "7f530282cac2e4a87fe6b9d12b52c7b8077c8774"
   },
   {
    "id": "sfxkit:money-notes",
@@ -10296,7 +10592,8 @@
    "lufs": -25,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "0b586210e162e5d5032e2f4a3f98806b57bee81d"
   },
   {
    "id": "sfxkit:money-register",
@@ -10329,7 +10626,8 @@
    "lufs": -22,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "9015ee541ebf6bc883cc8e1bfaab60f8e0275052"
   },
   {
    "id": "sfxkit:digital-blip-clear",
@@ -10363,7 +10661,8 @@
    "lufs": -22,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "ac7e7479585ae57844dad8a97dbcdd36605e8b57"
   },
   {
    "id": "sfxkit:digital-blip-subtle",
@@ -10397,7 +10696,8 @@
    "lufs": -26,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "d8758d7ebc4a45c57799a9fb40f6e65a9ae75b1a"
   },
   {
    "id": "sfxkit:digital-breach",
@@ -10432,7 +10732,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "42a36f403b19cb0f7a1d3d30fbd51c82eeca3e0a"
   },
   {
    "id": "sfxkit:digital-corrupt",
@@ -10468,7 +10769,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "29bbdd323be9ca4a99633fc233db497b28f9e655"
   },
   {
    "id": "sfxkit:digital-decrypt",
@@ -10504,7 +10806,8 @@
     "risers",
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "0dc0fa9e1a7c467bedce141c320dc9d182cd5d37"
   },
   {
    "id": "sfxkit:digital-denied",
@@ -10539,7 +10842,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "ddfd31d57113dc0b29fac0bc5e9d778f3a87c965"
   },
   {
    "id": "sfxkit:digital-glitch-clear",
@@ -10574,7 +10878,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "f2481fb0654352dcb015ce472d3538da7b3a251b"
   },
   {
    "id": "sfxkit:digital-glitch-subtle",
@@ -10609,7 +10914,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "36d0624dc7bcf76d6eb29a69f35d1c04d37af434"
   },
   {
    "id": "sfxkit:digital-hacker",
@@ -10645,7 +10951,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "a51c70cf1462d7e82f60ed49a8e830f816347eb1"
   },
   {
    "id": "sfxkit:digital-interference",
@@ -10681,8 +10988,10 @@
    "a7_categories": [
     "risers",
     "lab_science",
+    "cinematic_atmosphere",
     "transitions"
-   ]
+   ],
+   "sha1": "6877ba25ad6ac16427365f94e353e86a33d86e3d"
   },
   {
    "id": "sfxkit:digital-power-down",
@@ -10717,7 +11026,8 @@
    "a7_categories": [
     "industrial_ambience",
     "lab_science"
-   ]
+   ],
+   "sha1": "4782fac63272c0311360508cecf9403db9890fe5"
   },
   {
    "id": "sfxkit:digital-power-up",
@@ -10753,7 +11063,8 @@
     "risers",
     "industrial_ambience",
     "lab_science"
-   ]
+   ],
+   "sha1": "cb86ca989502ab88a5b64569c8a2619e8c7d6389"
   },
   {
    "id": "sfxkit:digital-process-clear",
@@ -10787,7 +11098,8 @@
    "lufs": -22,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "d0a929e84594f9a45dedcacd0e3de11f1b9b0a6c"
   },
   {
    "id": "sfxkit:digital-process-subtle",
@@ -10821,7 +11133,8 @@
    "lufs": -26,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "1d2cb5c999b0a66a38838f2e0b03f5b3cc2cc616"
   },
   {
    "id": "sfxkit:digital-radio",
@@ -10857,7 +11170,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "71882c3610ae865d2a9898b4ca5036c5d9eacc21"
   },
   {
    "id": "sfxkit:digital-scan-clear",
@@ -10892,7 +11206,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "4f813c7f856a42335471b065e4a49d9570c558fa"
   },
   {
    "id": "sfxkit:digital-scan-subtle",
@@ -10927,7 +11242,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "e793ce2124421561f2f8185344be13c58915d872"
   },
   {
    "id": "sfxkit:digital-scramble",
@@ -10963,7 +11279,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "d23e2d1a8f7c61ee2b93fc1f9ccb22bc2d9cf7a3"
   },
   {
    "id": "sfxkit:digital-signal-drop",
@@ -10997,8 +11314,10 @@
    "lufs": -24,
    "a7_categories": [
     "lab_science",
+    "nature",
     "transitions"
-   ]
+   ],
+   "sha1": "03677e15625a2d4480f91ee869bdd84e5a2c080d"
   },
   {
    "id": "sfxkit:digital-static",
@@ -11032,8 +11351,10 @@
    "lufs": -24,
    "a7_categories": [
     "lab_science",
+    "weather",
     "transitions"
-   ]
+   ],
+   "sha1": "a3ed589948b278a02d12c9e04fe8806c9fff1c1b"
   },
   {
    "id": "sfxkit:data-bar-grow",
@@ -11069,7 +11390,8 @@
     "risers",
     "mechanical",
     "lab_science"
-   ]
+   ],
+   "sha1": "63b2a84c92613e87a79a09763138028a5a63b646"
   },
   {
    "id": "sfxkit:data-chart-reveal",
@@ -11101,7 +11423,8 @@
    "lufs": -23,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "65f8284969b37ae26e47ce90d2369b38b903af5f"
   },
   {
    "id": "sfxkit:data-countup-long",
@@ -11135,7 +11458,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "9e4a44bd5bcd4e1d48bee364f6a3ed9058df5203"
   },
   {
    "id": "sfxkit:data-countup-medium",
@@ -11169,7 +11493,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "3a71503cf372631b38ab2795d96930c18610f13f"
   },
   {
    "id": "sfxkit:data-countup-short",
@@ -11203,7 +11528,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "f6a934cdcbb744fe5fd32483e462639574f8918a"
   },
   {
    "id": "sfxkit:data-decrease-long",
@@ -11237,7 +11563,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "ff5b82898a0a5c27902bdca5079155c16764b115"
   },
   {
    "id": "sfxkit:data-decrease-medium",
@@ -11271,7 +11598,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "4729497b084c48daa384fc1cecb14c0ecf26fb3e"
   },
   {
    "id": "sfxkit:data-decrease-short",
@@ -11305,7 +11633,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "9d9045c8b21d8f2ec7d556b1618090e01d998863"
   },
   {
    "id": "sfxkit:data-number-land",
@@ -11338,7 +11667,8 @@
    "lufs": -22,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "7d30ad6d8aaa55d11434ac4e9318a35763475717"
   },
   {
    "id": "sfxkit:data-progress-long",
@@ -11372,7 +11702,8 @@
    "lufs": -25,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "481b5ab0dc886fe028ef12bdc55d2d7f4e8a41ab"
   },
   {
    "id": "sfxkit:data-progress-short",
@@ -11407,7 +11738,8 @@
    "a7_categories": [
     "risers",
     "lab_science"
-   ]
+   ],
+   "sha1": "a821b219e61ca0a24a88de8829d9e6204293d98f"
   },
   {
    "id": "sfxkit:data-tick",
@@ -11441,7 +11773,1010 @@
    "a7_categories": [
     "mechanical",
     "lab_science"
-   ]
+   ],
+   "sha1": "0ebe650d37371ee8777985c983fe61d9ad3eb5be"
+  },
+  {
+   "id": "a7lib:a7synth-birds-dawn",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/birds-dawn.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "birds dawn",
+   "description": "Dawn birds: synthetic chirp phrases over soft air (seamless loop)",
+   "use_for": [
+    "Dawn birds: synthetic chirp phrases over soft air"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "birds",
+    "dawn chorus",
+    "nature",
+    "morning",
+    "forest",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "nature"
+   ],
+   "sha1": "5e39c0581d5e4e6d4ea8e67de9137b21e7a06918"
+  },
+  {
+   "id": "a7lib:a7synth-city-distant",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/city-distant.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "city distant",
+   "description": "Distant city: traffic rumble and passing swishes (seamless loop)",
+   "use_for": [
+    "Distant city: traffic rumble and passing swishes"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "city",
+    "urban",
+    "traffic",
+    "distant",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -37.1,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "environment_ambience",
+    "city_urban"
+   ],
+   "sha1": "66dca7d98a414d630a0c6a2ef11879755c347b8b"
+  },
+  {
+   "id": "a7lib:a7synth-city-night",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/city-night.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "city night",
+   "description": "City at night: low rumble, rare cars, one far siren (seamless loop)",
+   "use_for": [
+    "City at night: low rumble, rare cars, one far siren"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "city",
+    "urban",
+    "night",
+    "distant",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "environment_ambience",
+    "city_urban"
+   ],
+   "sha1": "9d192f368af2e4f37773ef3eb7cd4de375790ae3"
+  },
+  {
+   "id": "a7lib:a7synth-city-traffic",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/city-traffic.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "city traffic",
+   "description": "Street traffic: rumble and cars passing (seamless loop)",
+   "use_for": [
+    "Street traffic: rumble and cars passing"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "city",
+    "urban",
+    "traffic",
+    "street",
+    "cars",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "environment_ambience",
+    "city_urban"
+   ],
+   "sha1": "9347dfe1a67ba60e8222118ab81f9e065f308dd2"
+  },
+  {
+   "id": "a7lib:a7synth-fire-crackle",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/fire-crackle.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "fire crackle",
+   "description": "Fire bed with crackles (seamless loop)",
+   "use_for": [
+    "Fire bed with crackles"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "fire",
+    "crackle",
+    "warm",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience"
+   ],
+   "sha1": "55f14b43837c8d4ff57edbdd5439f4af503cdf47"
+  },
+  {
+   "id": "a7lib:a7synth-forest-night",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/forest-night.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "forest night",
+   "description": "Night forest: crickets over soft wind (seamless loop)",
+   "use_for": [
+    "Night forest: crickets over soft wind"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "forest",
+    "night",
+    "crickets",
+    "insects",
+    "nature",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "weather",
+    "nature"
+   ],
+   "sha1": "02a9070eac12a339fc3c19cb6b58ec2ecc94e872"
+  },
+  {
+   "id": "a7lib:a7synth-heartbeat-slow",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/heartbeat-slow.flac",
+   "exists": true,
+   "category": "cinematic_impacts",
+   "name": "heartbeat slow",
+   "description": "Slow heartbeat at 62 bpm; sleep, body, suspense (seamless loop)",
+   "use_for": [
+    "Slow heartbeat at 62 bpm; sleep, body, suspense"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "heartbeat",
+    "pulse",
+    "body",
+    "tension",
+    "sleep",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "cinematic_impacts",
+    "risers",
+    "environment_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "9f9543cbaf107ea6cbc7aeee11df5f661366e382"
+  },
+  {
+   "id": "a7lib:a7synth-lab-hum",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/lab-hum.flac",
+   "exists": true,
+   "category": "lab_science",
+   "name": "lab hum",
+   "description": "Laboratory bed: mains hum and equipment fan (seamless loop)",
+   "use_for": [
+    "Laboratory bed: mains hum and equipment fan"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "lab",
+    "laboratory",
+    "hum",
+    "ambience",
+    "science",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "lab_science",
+    "environment_ambience"
+   ],
+   "sha1": "5deafff583caf0ff59f5dd5af2bf42195c1c9c41"
+  },
+  {
+   "id": "a7lib:a7synth-lab-monitor-bed",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/lab-monitor-bed.flac",
+   "exists": true,
+   "category": "lab_science",
+   "name": "lab monitor bed",
+   "description": "Lab hum with a soft monitor beep every 1.25 s (seamless loop)",
+   "use_for": [
+    "Lab hum with a soft monitor beep every 1.25 s"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "lab",
+    "monitor",
+    "beep",
+    "medical",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "lab_science",
+    "environment_ambience"
+   ],
+   "sha1": "21d73f62c99f15dd3471a479d3b6a5cfae6f24ad"
+  },
+  {
+   "id": "a7lib:a7synth-neural-shimmer",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/neural-shimmer.flac",
+   "exists": true,
+   "category": "particles",
+   "name": "neural shimmer",
+   "description": "Sparse high blips: neurons firing, data, particles (seamless loop)",
+   "use_for": [
+    "Sparse high blips: neurons firing, data, particles"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "neural",
+    "brain",
+    "shimmer",
+    "particles",
+    "science",
+    "sparkle",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "lab_science",
+    "particles",
+    "environment_ambience"
+   ],
+   "sha1": "176cdc5bd04ba10db1939d486721442bf244e9e4"
+  },
+  {
+   "id": "a7lib:a7synth-ocean-waves",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/ocean-waves.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "ocean waves",
+   "description": "Ocean swells breaking every 7-9 s (seamless loop)",
+   "use_for": [
+    "Ocean swells breaking every 7-9 s"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "ocean",
+    "sea",
+    "waves",
+    "nature",
+    "water",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "water_liquid",
+    "environment_ambience",
+    "nature"
+   ],
+   "sha1": "22788b5b668e9a60aa85f38b3b8b6faf383cd804"
+  },
+  {
+   "id": "a7lib:a7synth-rain-heavy",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/rain-heavy.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "rain heavy",
+   "description": "Heavy rain with low rumble (seamless loop)",
+   "use_for": [
+    "Heavy rain with low rumble"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "rain",
+    "storm",
+    "weather",
+    "downpour",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "environment_ambience",
+    "weather"
+   ],
+   "sha1": "b70755d756b2a0102bbf594105374a5e72428ce9"
+  },
+  {
+   "id": "a7lib:a7synth-rain-light",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/rain-light.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "rain light",
+   "description": "Light rain on a soft surface (seamless loop)",
+   "use_for": [
+    "Light rain on a soft surface"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "rain",
+    "weather",
+    "drizzle",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "weather"
+   ],
+   "sha1": "a6a5ebc62f89ee0549f54dbe7ae5170cfd40562a"
+  },
+  {
+   "id": "a7lib:a7synth-room-tone-bedroom-night",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/room-tone-bedroom-night.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "room tone bedroom night",
+   "description": "Bedroom at night: still air and a faint appliance hum (seamless loop)",
+   "use_for": [
+    "Bedroom at night: still air and a faint appliance hum"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "room tone",
+    "interior",
+    "bedroom",
+    "night",
+    "sleep",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "environment_ambience",
+    "room_tone"
+   ],
+   "sha1": "85fa04d2c1920d738e55ec4c9071be4b08a72591"
+  },
+  {
+   "id": "a7lib:a7synth-room-tone-hall",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/room-tone-hall.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "room tone hall",
+   "description": "Large interior: airy hall tone (seamless loop)",
+   "use_for": [
+    "Large interior: airy hall tone"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "room tone",
+    "interior",
+    "hall",
+    "large",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "room_tone"
+   ],
+   "sha1": "5bdc62893e8704677fce96d9398d9f3bfc24b049"
+  },
+  {
+   "id": "a7lib:a7synth-room-tone-interior",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/room-tone-interior.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "room tone interior",
+   "description": "Quiet interior room tone; the floor under dialogue-free shots (seamless loop)",
+   "use_for": [
+    "Quiet interior room tone; the floor under dialogue-free shots"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "room tone",
+    "interior",
+    "ambience",
+    "quiet",
+    "bedroom",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "room_tone"
+   ],
+   "sha1": "7f4f44c50e6486f937462e069712b4fe841a1a2a"
+  },
+  {
+   "id": "a7lib:a7synth-server-room",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/server-room.flac",
+   "exists": true,
+   "category": "industrial_ambience",
+   "name": "server room",
+   "description": "Server or machine room: broadband fans and hum (seamless loop)",
+   "use_for": [
+    "Server or machine room: broadband fans and hum"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "server",
+    "data",
+    "hum",
+    "fan",
+    "industrial",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "mechanical",
+    "industrial_ambience",
+    "lab_science",
+    "environment_ambience"
+   ],
+   "sha1": "ee9d153d0f01d7c574032f50463e6995d62faa31"
+  },
+  {
+   "id": "a7lib:a7synth-space-atmosphere",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/space-atmosphere.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "space atmosphere",
+   "description": "Deep space atmosphere: beating sub and airy highs (seamless loop)",
+   "use_for": [
+    "Deep space atmosphere: beating sub and airy highs"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "space",
+    "atmosphere",
+    "sub",
+    "air",
+    "cinematic",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "ec258fd3ae61ff8ced64a913ff14534a38a49492"
+  },
+  {
+   "id": "a7lib:a7synth-stream-water",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/stream-water.flac",
+   "exists": true,
+   "category": "water_liquid",
+   "name": "stream water",
+   "description": "Running stream with small bubbling (seamless loop)",
+   "use_for": [
+    "Running stream with small bubbling"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "stream",
+    "brook",
+    "water",
+    "nature",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "water_liquid",
+    "environment_ambience",
+    "nature"
+   ],
+   "sha1": "31b947d5f5f237ff98ccb384d81dd9cbee9fe9fb"
+  },
+  {
+   "id": "a7lib:a7synth-tension-drone",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/tension-drone.flac",
+   "exists": true,
+   "category": "risers",
+   "name": "tension drone",
+   "description": "Low cinematic tension drone with a slow filter breath (seamless loop)",
+   "use_for": [
+    "Low cinematic tension drone with a slow filter breath"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "tension",
+    "drone",
+    "cinematic",
+    "dark",
+    "atmosphere",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "risers",
+    "industrial_ambience",
+    "environment_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "d7bd7172fb49569196a12f6948ce58122fca11ad"
+  },
+  {
+   "id": "a7lib:a7synth-underwater-bed",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/underwater-bed.flac",
+   "exists": true,
+   "category": "water_liquid",
+   "name": "underwater bed",
+   "description": "Submerged low bed with sparse bubbles (seamless loop)",
+   "use_for": [
+    "Submerged low bed with sparse bubbles"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "underwater",
+    "water",
+    "bubbles",
+    "ocean",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "water_liquid",
+    "environment_ambience",
+    "nature",
+    "underwater"
+   ],
+   "sha1": "80dfcccd8190e71165ae5771fc9fa9472651e802"
+  },
+  {
+   "id": "a7lib:a7synth-underwater-deep",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/underwater-deep.flac",
+   "exists": true,
+   "category": "water_liquid",
+   "name": "underwater deep",
+   "description": "Deep water: pressure rumble and slow large bubbles (seamless loop)",
+   "use_for": [
+    "Deep water: pressure rumble and slow large bubbles"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "underwater",
+    "deep",
+    "ocean",
+    "pressure",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "industrial_ambience",
+    "water_liquid",
+    "environment_ambience",
+    "nature",
+    "underwater"
+   ],
+   "sha1": "e8ea541cbbae01ed50590bb2f9f79221df1908a9"
+  },
+  {
+   "id": "a7lib:a7synth-underwater-sonar",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/underwater-sonar.flac",
+   "exists": true,
+   "category": "water_liquid",
+   "name": "underwater sonar",
+   "description": "Deep water with a sonar ping every 4 s and its echo (seamless loop)",
+   "use_for": [
+    "Deep water with a sonar ping every 4 s and its echo"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "underwater",
+    "sonar",
+    "submarine",
+    "ping",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "water_liquid",
+    "environment_ambience",
+    "underwater"
+   ],
+   "sha1": "1fd1f4b8b7a938b69244c10efc5a7ba453559664"
+  },
+  {
+   "id": "a7lib:a7synth-wind-soft",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/wind-soft.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "wind soft",
+   "description": "Soft outdoor wind with slow gusts (seamless loop)",
+   "use_for": [
+    "Soft outdoor wind with slow gusts"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "wind",
+    "weather",
+    "outdoor",
+    "ambience",
+    "calm",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "weather"
+   ],
+   "sha1": "07b989e2b1873f0269f4daa67b7d03769e41b4e7"
+  },
+  {
+   "id": "a7lib:a7synth-wind-strong",
+   "source": "A7 synthesised (scripts/sfx_synth.py)",
+   "licence": "CC0 1.0",
+   "attribution": false,
+   "path": "/home/user/a7-sfx-library/synth/wind-strong.flac",
+   "exists": true,
+   "category": "environment_ambience",
+   "name": "wind strong",
+   "description": "Strong gusting wind with whistles (seamless loop)",
+   "use_for": [
+    "Strong gusting wind with whistles"
+   ],
+   "avoid_for": [
+    "a hit or a sync point"
+   ],
+   "tags": [
+    "wind",
+    "storm",
+    "weather",
+    "howl",
+    "ambience",
+    "bed",
+    "loop"
+   ],
+   "duration": 30.0,
+   "sync_at": null,
+   "sync_meets": null,
+   "lufs": -30.0,
+   "loop": true,
+   "author": "A7Decodez (generated)",
+   "source_url": null,
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "a7_categories": [
+    "environment_ambience",
+    "weather"
+   ],
+   "sha1": "152666e3a34b1b461efd8e50dac2f9b2e859ecec"
   },
   {
    "id": "ave:whoosh-soft",
@@ -11467,7 +12802,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "425c59c7a9d4d6d78f42745508dc4d08b4d259b9"
   },
   {
    "id": "ave:whoosh-short",
@@ -11493,7 +12829,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "1ff39c07119fec3dcad7b152fec45cffa1a4398e"
   },
   {
    "id": "ave:slide-1",
@@ -11518,7 +12855,8 @@
    "origin": "Kenney (kenney.nl), casino-audio pack, file card-slide-1.ogg",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "c99f6e27a593180aa94d321ab031b42a1ca1a6d9"
   },
   {
    "id": "ave:slide-2",
@@ -11543,7 +12881,8 @@
    "origin": "Kenney (kenney.nl), casino-audio pack, file card-slide-5.ogg",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "4ea96026b43c4560bf63ad7ae8b366dbd40c4427"
   },
   {
    "id": "ave:sweep-long",
@@ -11568,7 +12907,8 @@
    "origin": "Kenney (kenney.nl), casino-audio pack, file card-fan-2.ogg",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "47110d6970d1adf42e357eedce6c13f53907be1b"
   },
   {
    "id": "ave:page-turn",
@@ -11593,7 +12933,8 @@
    "origin": "Kenney (kenney.nl), rpg-audio pack, file bookFlip1.ogg",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "331c52dc3f15f66704c6032d8c87050606f3b7e1"
   },
   {
    "id": "ave:click-mouse",
@@ -11618,7 +12959,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file mouseclick1.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6f2e873693e35dafbe750650e40075534381263d"
   },
   {
    "id": "ave:click-soft",
@@ -11643,7 +12985,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file click1.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c20053148c64b5bfed83ba32a4692da304ce8500"
   },
   {
    "id": "ave:tap",
@@ -11667,7 +13010,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file select_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "8ac8ca12725278e035375b254853f06988f79cdd"
   },
   {
    "id": "ave:toggle",
@@ -11691,7 +13035,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file toggle_001.ogg",
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "5412b7a49ca971914997e9f4e0b6f23f9355fe38"
   },
   {
    "id": "ave:pop-1",
@@ -11716,7 +13061,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file drop_002.ogg",
    "a7_categories": [
     "water_liquid"
-   ]
+   ],
+   "sha1": "fab2498c24be177598a7dff7abe59e66f78b2314"
   },
   {
    "id": "ave:pop-2",
@@ -11741,7 +13087,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file pluck_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d8f9b5ee18131e4ceaf374dce5525bfae3ed99c9"
   },
   {
    "id": "ave:appear",
@@ -11765,7 +13112,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file maximize_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "8e32c616af444694c712ce89bafb5f079a8ff9c9"
   },
   {
    "id": "ave:disappear",
@@ -11789,7 +13137,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file minimize_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "99bb189c283e7766e34677b7605df747c374bb0b"
   },
   {
    "id": "ave:notification-1",
@@ -11814,7 +13163,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file glass_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "41bed3642dc70050ef6da67577af63fc55ddac03"
   },
   {
    "id": "ave:notification-2",
@@ -11839,7 +13189,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file bong_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "12ed78fa1d69cf3cce0fd21cf97d509ee11e785b"
   },
   {
    "id": "ave:question",
@@ -11863,7 +13214,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file question_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d4f5bf61286327e27ff2e794ca56d5e5303f2f90"
   },
   {
    "id": "ave:error-1",
@@ -11888,7 +13240,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file error_004.ogg",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "e1e0e78b55d26bf4d01bacf9507febf8a8bcfcfa"
   },
   {
    "id": "ave:error-2",
@@ -11913,7 +13266,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file error_008.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "83ef27267abfeb63a523bd0f1fc56fdf06c47870"
   },
   {
    "id": "ave:success-1",
@@ -11938,7 +13292,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file confirmation_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "88e62a7aea5862f20c816ce5a4cd35c9cd8da6ae"
   },
   {
    "id": "ave:success-2",
@@ -11963,7 +13318,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file confirmation_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "5035ee302d0fea60ae7bffee10d1c7e2a0982923"
   },
   {
    "id": "ave:key-press",
@@ -11988,7 +13344,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file click5.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "55d9c0a81046bc79ae55dc37867607acb279bef3"
   },
   {
    "id": "ave:typing-clicks-3s",
@@ -12014,7 +13371,8 @@
    "origin": "composed from click2, click4 and click5 of Kenney UI Audio (CC0)",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "60c0b90f85a146fb74f2d4db85c9c6b4504e4389"
   },
   {
    "id": "ave:scroll",
@@ -12038,7 +13396,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file scroll_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "aa349a87694782c8792058cee3100bebe935eb60"
   },
   {
    "id": "ave:impact-soft-1",
@@ -12064,7 +13423,8 @@
    "origin": "Kenney (kenney.nl), impact-sounds pack, file impactSoft_heavy_000.ogg",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "b910fb5d6cd15159b593e3f4eb6e41f5d3e1ffe9"
   },
   {
    "id": "ave:impact-soft-2",
@@ -12090,7 +13450,8 @@
    "origin": "Kenney (kenney.nl), impact-sounds pack, file impactSoft_heavy_002.ogg",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "356e7eaf596ebe99654c4319c8e703a047b729e4"
   },
   {
    "id": "ave:dry-thud",
@@ -12115,7 +13476,8 @@
    "origin": "Kenney (kenney.nl), impact-sounds pack, file impactSoft_medium_001.ogg",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "021337d27407d1da8744f3240fa9124cfa12c420"
   },
   {
    "id": "ave:music-contemplation",
@@ -12140,7 +13502,8 @@
    "origin": "\"Contemplation\" by Joth on OpenGameArt.org",
    "a7_categories": [
     "environment_ambience"
-   ]
+   ],
+   "sha1": "65e74bd5b8f3301804ba6163aeca2850d7b8a6ac"
   },
   {
    "id": "ave:music-lofi-tea",
@@ -12166,7 +13529,8 @@
    "origin": "\"A cup of tea (lofi Compilation)\" by TAD on OpenGameArt.org",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1e592fe5ad48d5bc23ab153bac083f9ec0382fb9"
   },
   {
    "id": "ave:music-calm-loop",
@@ -12192,7 +13556,8 @@
    "origin": "\"Calm Loop (Relaxing.mp3)\" by wipics on OpenGameArt.org",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "8f888726746031a3180a65bf699658d8ea2b91cb"
   },
   {
    "id": "ave:riser-short-2s",
@@ -12219,7 +13584,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "c766af99d92aac6bcf22c257617e5b843fe56081"
   },
   {
    "id": "ave:riser-medium-4s",
@@ -12246,7 +13612,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "b441a5e091e7c0123e19941c2fdb349fab3f9a79"
   },
   {
    "id": "ave:riser-long-8s",
@@ -12273,7 +13640,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "5b04ef02f35009afa7c61187a03e45d649408411"
   },
   {
    "id": "ave:swell-soft-3s",
@@ -12299,8 +13667,10 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "risers",
+    "cinematic_atmosphere",
     "transitions"
-   ]
+   ],
+   "sha1": "2b8ae688b1a588dff7ab32b6213991b300469d8a"
   },
   {
    "id": "ave:whoosh-medium-1s",
@@ -12327,7 +13697,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "abea173c24419a98242c35f72e5b46843dcc3392"
   },
   {
    "id": "ave:whoosh-long-2s",
@@ -12354,7 +13725,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "5c6fe1ddef668a33d12bd3119cf4345a65a02273"
   },
   {
    "id": "ave:whoosh-reverse-1s",
@@ -12382,7 +13754,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "c53c3b418ff7d847354226cc7f4fcccd078dde58"
   },
   {
    "id": "ave:reverse-cymbal-2s",
@@ -12408,7 +13781,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "afada2c8ad51816e8806540adcef8be68381ce82"
   },
   {
    "id": "ave:downlifter-2s",
@@ -12434,7 +13808,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "8b49a745756c68b05afdb663fdaba8334486f181"
   },
   {
    "id": "ave:send-whoosh-up",
@@ -12461,7 +13836,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "314fe9160c2b5729b97ef13e0a031544917edae4"
   },
   {
    "id": "ave:glitch-soft-1",
@@ -12488,7 +13864,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "9a1c0d111bf251cca318becb8ce2e7465d2029e5"
   },
   {
    "id": "ave:glitch-soft-2",
@@ -12514,7 +13891,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "daf7b2f2827e4bac4fc02320bf7f029f714f7e95"
   },
   {
    "id": "ave:stinger-calm-pad",
@@ -12540,8 +13918,10 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "cinematic_impacts",
+    "cinematic_atmosphere",
     "transitions"
-   ]
+   ],
+   "sha1": "ddade7598b18564bc2d90953f0d2b5203b7f1fe8"
   },
   {
    "id": "ave:stinger-serious-low",
@@ -12568,7 +13948,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "c344f9d1ef69ca7ceb3cdfff7d594e63e0ca8b33"
   },
   {
    "id": "ave:stinger-energetic-hit",
@@ -12596,7 +13977,8 @@
     "cinematic_impacts",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "e77a046597edc3770d8403ab22906a8a8b74bb35"
   },
   {
    "id": "ave:stinger-intro-bells",
@@ -12624,7 +14006,8 @@
     "cinematic_impacts",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "004cea1cd6267a571f75038d82061ff995880199"
   },
   {
    "id": "ave:stinger-outro-soft",
@@ -12651,7 +14034,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "3764b10a1e1c060dfeb8760be223333d00e1c8e6"
   },
   {
    "id": "ave:stinger-win-piano",
@@ -12678,7 +14062,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "fe35886e120fbc4a0c22829320e569fcd9be1398"
   },
   {
    "id": "ave:stinger-win-vibraphone",
@@ -12705,7 +14090,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "345ba56f493a5ea972a7a9dbce171dfe24346d99"
   },
   {
    "id": "ave:stinger-win-strings",
@@ -12732,7 +14118,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "6b302f5a4495d19aa130b82e58307fa2340d491a"
   },
   {
    "id": "ave:stinger-win-brass",
@@ -12759,7 +14146,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "09d435fd5cffdff29ccada1175176c2e0e34103b"
   },
   {
    "id": "ave:stinger-fanfare-short",
@@ -12786,7 +14174,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "72a518d8c26b83afc337ed06d01fec6ab36a552f"
   },
   {
    "id": "ave:stinger-steel-drums-short",
@@ -12814,7 +14203,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "3062e1b9f98650e1277c3cf51f2531e45f3eeec6"
   },
   {
    "id": "ave:stinger-sax-short",
@@ -12841,7 +14231,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "c0d08ab4e7e5719bf56bb23d901d6f61037ce252"
   },
   {
    "id": "ave:stinger-pizzicato-short",
@@ -12868,7 +14259,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "64c79079014d2af6cef5a478e469e45901ad50eb"
   },
   {
    "id": "ave:stinger-hit-short",
@@ -12895,7 +14287,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "transitions"
-   ]
+   ],
+   "sha1": "ba8dac891bb949cf1acba0700a37f529442c2c95"
   },
   {
    "id": "ave:click-soft-2",
@@ -12921,7 +14314,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file click_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b254c8c08808429b6ab80ffca69318c522ba59e4"
   },
   {
    "id": "ave:click-sharp",
@@ -12946,7 +14340,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file click_004.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "746d89031a8613de25109d43661886ccc5f5de57"
   },
   {
    "id": "ave:mouse-release",
@@ -12971,7 +14366,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file mouserelease1.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "1627b97450fdaba99e1da09551c7840a4bad98b3"
   },
   {
    "id": "ave:hover-1",
@@ -12996,7 +14392,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file rollover2.ogg",
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "e252d8c344d28d534a24191197cc28f2a535a825"
   },
   {
    "id": "ave:hover-2",
@@ -13021,7 +14418,8 @@
    "origin": "Kenney (kenney.nl), ui-audio pack, file rollover4.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "81dd48bc16c50e1d59104bfcb5b3c9f820c75ee5"
   },
   {
    "id": "ave:select-1",
@@ -13046,7 +14444,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file select_003.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "14d511fd8e19af4ac0602c15f977f90b6bb4ca83"
   },
   {
    "id": "ave:select-2",
@@ -13071,7 +14470,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file select_006.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2e7e820d4e46f938306ea2b02487ea743d43c6f8"
   },
   {
    "id": "ave:switch-1",
@@ -13096,7 +14496,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file switch_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a2b7033adce00c8bc5952121c38fc6338ec3f9c9"
   },
   {
    "id": "ave:modal-open",
@@ -13121,7 +14522,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file open_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e6bfa5b936f4a21191de8049ca6207dc898cf172"
   },
   {
    "id": "ave:modal-close",
@@ -13146,7 +14548,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file close_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "4c5acc2c6de94ac98461405ddcc858dfdb47c377"
   },
   {
    "id": "ave:back-nav",
@@ -13171,7 +14574,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file back_001.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "32159c86a00e8ec201d4c6adeac5b5ea91c99ec0"
   },
   {
    "id": "ave:panel-expand",
@@ -13196,7 +14600,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file maximize_004.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7846b7618c31bbea291994cbde36eae2327a7056"
   },
   {
    "id": "ave:panel-collapse",
@@ -13221,7 +14626,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file minimize_004.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "faf6d53ee0bc477134d117a25db13477c1c26e76"
   },
   {
    "id": "ave:drop-item",
@@ -13246,7 +14652,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file drop_003.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d94cb05f05db21ea77ae01b66ab847390a5c71a1"
   },
   {
    "id": "ave:drag-item",
@@ -13271,7 +14678,8 @@
    "origin": "Kenney (kenney.nl), casino-audio pack, file card-shove-1.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "cbc3614e41d349961a205f2a6e2d7fa5853c9307"
   },
   {
    "id": "ave:copy-pluck",
@@ -13296,7 +14704,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file pluck_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "81b29831cd9c5946e013267bd88f929dbff01972"
   },
   {
    "id": "ave:notification-3",
@@ -13321,7 +14730,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file glass_003.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "479f1507bb49055412ce044a2aaa7358c1475f76"
   },
   {
    "id": "ave:notification-4",
@@ -13346,7 +14756,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file glass_005.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "3f639f9cb05c99c1d16ccae685615ff07a92ccba"
   },
   {
    "id": "ave:alert-soft",
@@ -13371,7 +14782,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c75a83f8ed351c4a1fa9174192310f7863d7a1e9"
   },
   {
    "id": "ave:bell-ding",
@@ -13396,7 +14808,8 @@
    "origin": "\"Pleasing Bell Sound Effect\" by Spring Spring on OpenGameArt.org, file pleasing-bell.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c8558518cdcdb3fa808e8ab9a84642258eceb6d0"
   },
   {
    "id": "ave:countdown-beeps-3-2-1",
@@ -13424,7 +14837,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "7a2be5ffd99d8c4b72de061c503c736ae5da6b33"
   },
   {
    "id": "ave:beep-short",
@@ -13449,7 +14863,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "1440877192e958c1545101bf36f4bd66c4c17be0"
   },
   {
    "id": "ave:tick-soft",
@@ -13474,7 +14889,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file tick_002.ogg",
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "3d9d906be72fd72f6966f113afc44b5aa4a6ecc5"
   },
   {
    "id": "ave:clock-tick",
@@ -13499,7 +14915,8 @@
    "origin": "\"Clock Tick\" by IgnasD on OpenGameArt.org, file Timetick.ogg",
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "16253823f29ab1f1a37dbb2700b015951157ec66"
   },
   {
    "id": "ave:success-3",
@@ -13524,7 +14941,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file confirmation_003.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "f72fbe43098f8a21e00c8bc7973919852e7570b2"
   },
   {
    "id": "ave:success-4",
@@ -13549,7 +14967,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file confirmation_004.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7d0c023dd52de7dcd6b7a6cfca21a8515ed5eee1"
   },
   {
    "id": "ave:success-chime",
@@ -13574,7 +14993,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "risers"
-   ]
+   ],
+   "sha1": "b9740b2b504c1583a5bbbafec1ce700300326fc3"
   },
   {
    "id": "ave:check-mark",
@@ -13599,7 +15019,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "50f55afec009d97f01a92458a6f1d5854ddf323f"
   },
   {
    "id": "ave:success-bell",
@@ -13624,7 +15045,8 @@
    "origin": "\"Correct Bell\" by Fupi on OpenGameArt.org, file bell.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "44b3a495364bf77be3318b5f64715eb7180e3d3c"
   },
   {
    "id": "ave:error-3",
@@ -13649,7 +15071,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file error_006.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e912e453a64ade42de20a5337dde48ddde26a0ac"
   },
   {
    "id": "ave:error-4",
@@ -13674,7 +15097,8 @@
    "origin": "Kenney (kenney.nl), interface-sounds pack, file error_002.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2c7acdc9112f07af9ec0ee01cd08b42686fe0837"
   },
   {
    "id": "ave:error-buzz-soft",
@@ -13700,7 +15124,8 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "23c154db0e9eb1c3ef2d19ebe73672610268066e"
   },
   {
    "id": "ave:impact-wood-light",
@@ -13726,7 +15151,8 @@
    "origin": "Kenney (kenney.nl), impact-sounds pack, file impactWood_light_002.ogg",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "9e87c9beab148f64bea12f6ebcc1fda71b735ca5"
   },
   {
    "id": "ave:impact-soft-3",
@@ -13752,7 +15178,8 @@
    "origin": "Kenney (kenney.nl), impact-sounds pack, file impactSoft_medium_003.ogg",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "8b477400c6857720f262f80101635e7f63dcf616"
   },
   {
    "id": "ave:cash-register-cha-ching",
@@ -13779,7 +15206,8 @@
    "origin": "composite made for this library: Kenney rpg-audio handleCoins.ogg (CC0) plus a synthesized register bell; dedicated to CC0",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "45b34e08dda30686faf6ba583c208d0ea45562b6"
   },
   {
    "id": "ave:purchase-coins",
@@ -13804,7 +15232,8 @@
    "origin": "\"Purchasing Sound Effect\" by Spring Spring on OpenGameArt.org, file snd_purchase_0.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "e22f5fd79e249c263fd569fe7c04f065bc23941c"
   },
   {
    "id": "ave:coins-handful-1",
@@ -13830,7 +15259,8 @@
    "origin": "Kenney (kenney.nl), rpg-audio pack, file handleCoins.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "3828b3442f87e297c0be135c48711889ce63d089"
   },
   {
    "id": "ave:coins-handful-2",
@@ -13856,7 +15286,8 @@
    "origin": "Kenney (kenney.nl), rpg-audio pack, file handleCoins2.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "4a7776050d1cc7170515c824396cf4eef7c2eebb"
   },
   {
    "id": "ave:coin-drop",
@@ -13881,7 +15312,8 @@
    "origin": "\"Coin Drop\" by Vinrax on OpenGameArt.org, file coin_drop.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "de3da5532e6ba3cada60b2aea15970819a1798cb"
   },
   {
    "id": "ave:coin-clink",
@@ -13906,7 +15338,8 @@
    "origin": "\"202 More Sound Effects\" by OwlishMedia on OpenGameArt.org, file Money/Money_32.wav (from MoreSounds.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "89ba2002e8a02432ce43b9e9c3acbc850b587e5a"
   },
   {
    "id": "ave:coins-clink-sequence",
@@ -13932,7 +15365,8 @@
    "origin": "\"202 More Sound Effects\" by OwlishMedia on OpenGameArt.org, file Money/Money_36.wav (from MoreSounds.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "9823dce5607336df9c3081e0ac7ed1e21cac8d5c"
   },
   {
    "id": "ave:stamp-thud",
@@ -13957,7 +15391,8 @@
    "origin": "composite made for this library: Kenney rpg-audio bookPlace1.ogg plus impact-sounds impactSoft_medium_000.ogg (both CC0); dedicated to CC0",
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "6c77a5e6dabf495a62d0581e1e0a191279742f60"
   },
   {
    "id": "ave:paper-crumple",
@@ -13982,7 +15417,8 @@
    "origin": "\"Various Paper Sound Effects\" by Luckius on OpenGameArt.org, file WAV/Paper Crushed - 1.wav (from sounds_6.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "2f851f315ff0875308b556c2cb108e1621e0ecd6"
   },
   {
    "id": "ave:paper-rip",
@@ -14007,7 +15443,8 @@
    "origin": "\"Various Paper Sound Effects\" by Luckius on OpenGameArt.org, file WAV/Paper Ripped - 1.wav (from sounds_6.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "3487f9732beab22c1fc854a071cf854da115fec0"
   },
   {
    "id": "ave:paper-handle-1",
@@ -14033,7 +15470,8 @@
    "origin": "\"Various Paper Sound Effects\" by Luckius on OpenGameArt.org, file WAV/Paper Sound - 1.wav (from sounds_6.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "355a3d759b7bf9fa744308f630dc471130375c33"
   },
   {
    "id": "ave:paper-handle-2",
@@ -14059,7 +15497,8 @@
    "origin": "\"Various Paper Sound Effects\" by Luckius on OpenGameArt.org, file WAV/Paper Sound - 2.wav (from sounds_6.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "79a1102040bddee1036442165a07b555a1571650"
   },
   {
    "id": "ave:paper-shuffle",
@@ -14084,7 +15523,8 @@
    "origin": "Kenney (kenney.nl), casino-audio pack, file card-shuffle.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "db14ea1f1b0b9da52984af1d3deab3846652f417"
   },
   {
    "id": "ave:book-open",
@@ -14109,7 +15549,8 @@
    "origin": "Kenney (kenney.nl), rpg-audio pack, file bookOpen.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "c84a42787889242c0d8be4c7024853cf2a1be15f"
   },
   {
    "id": "ave:book-close",
@@ -14134,7 +15575,8 @@
    "origin": "Kenney (kenney.nl), rpg-audio pack, file bookClose.ogg",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "b5c5cd903b114b7d59590417f9bc8097fe958c53"
   },
   {
    "id": "ave:pencil-write",
@@ -14159,7 +15601,8 @@
    "origin": "\"Pencil Sounds\" by AntumDeluge on OpenGameArt.org, file ogg/pencil_write.ogg (from pencil.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "86f4cce5ef9a170d0027c47cd39ca9743e3cb772"
   },
   {
    "id": "ave:calculator-keys",
@@ -14184,7 +15627,8 @@
    "origin": "composite made for this library from Kenney ui-audio click2.ogg and click3.ogg (CC0), pitched up and sequenced; dedicated to CC0",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d3acfe35d2b89630db862f777a294ac8d8564208"
   },
   {
    "id": "ave:keyboard-key-1",
@@ -14210,7 +15654,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Single Keys/keypress-003.wav (from unicae_games_keyboard_soundpack_1_0.zip)",
    "a7_categories": [
     "mechanical"
-   ]
+   ],
+   "sha1": "f0b8ab0fe126ad5d0a5762d931650c437040d28f"
   },
   {
    "id": "ave:keyboard-key-2",
@@ -14236,7 +15681,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Single Keys/keypress-017.wav (from unicae_games_keyboard_soundpack_1_0.zip)",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d5ed13a52077f30f891e80af41047ab0d9d78405"
   },
   {
    "id": "ave:keyboard-typing-1s",
@@ -14262,7 +15708,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Human Typing/human_vel-005.wav, 2.0-3.0 s",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d79697dcc0cd1af167a31140758a5c15c8621830"
   },
   {
    "id": "ave:keyboard-typing-3s",
@@ -14288,7 +15735,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Human Typing/human_vel-005.wav, 3.5-6.5 s",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "cb672259e7c14d522b39ee97d42ab125bcced866"
   },
   {
    "id": "ave:keyboard-typing-6s",
@@ -14314,7 +15762,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Human Typing/human_vel-001.wav, 2.0-8.0 s",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "da6c7f6b9df14fbebe195f71d1dd0d9feae9090c"
   },
   {
    "id": "ave:keyboard-typing-fast-4s",
@@ -14341,7 +15790,8 @@
    "origin": "\"Keyboard Soundpack #1 [Typing and Single Keystrokes]\" by unicaegames on OpenGameArt.org, file Generated Typing/generated-005_fast.wav, 0-4 s",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a9c5dedef1e202fb813b9df03072875cf1b391f7"
   },
   {
    "id": "ave:ambience-room-tone-30s",
@@ -14368,8 +15818,10 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "lab_science",
-    "environment_ambience"
-   ]
+    "environment_ambience",
+    "room_tone"
+   ],
+   "sha1": "cddb8bae4c69d62cca71033ec68a006dc4f1001a"
   },
   {
    "id": "ave:ambience-office-hvac-45s",
@@ -14396,8 +15848,10 @@
    "origin": "original, synthesized for this library, dedicated to CC0",
    "a7_categories": [
     "industrial_ambience",
-    "environment_ambience"
-   ]
+    "environment_ambience",
+    "room_tone"
+   ],
+   "sha1": "481f4935725a54d4776c80ea896e3462759ffe95"
   },
   {
    "id": "ave:ambience-office-busy-45s",
@@ -14424,7 +15878,8 @@
    "origin": "composite made for this library: synthesized room tone plus keyboard typing (unicaegames Keyboard Soundpack #1), Kenney ui-audio mouseclick1.ogg and Paper Sound - 3.wav (Luckius), all CC0; dedicated to CC0",
    "a7_categories": [
     "environment_ambience"
-   ]
+   ],
+   "sha1": "26cb7321c57aae0f7e93380ee23283e62c8ca634"
   },
   {
    "id": "ave:music-ambient-piano",
@@ -14449,8 +15904,10 @@
    "lufs": -16.3,
    "origin": "\"First Light Particles\" by Yoiyami on OpenGameArt.org, file first_light_particles_0.wav",
    "a7_categories": [
-    "environment_ambience"
-   ]
+    "environment_ambience",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "17de6dadbd5e549a9a09f2b71d5fb6965b9e6241"
   },
   {
    "id": "ave:music-cozy-acoustic",
@@ -14475,8 +15932,9 @@
    "lufs": -16.3,
    "origin": "\"Apple Cider\" by Zane Little Music on OpenGameArt.org, file apple_cider.wav",
    "a7_categories": [
-    "other"
-   ]
+    "environment_ambience"
+   ],
+   "sha1": "31fdc8390184541e8e76a07944779731373dc0b2"
   },
   {
    "id": "ave:music-funky-house",
@@ -14502,7 +15960,8 @@
    "origin": "\"Funky House\" by Of Far Different Nature on OpenGameArt.org, file Of Far Different Nature - Funky House (CC0).wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "9050e24311fbf722c45d93273a70972a43a08687"
   },
   {
    "id": "ave:music-inspiring-orchestral",
@@ -14528,7 +15987,8 @@
    "origin": "\"Rise Of The Early Dawn\" by antonioraymond71 on OpenGameArt.org, file rise_of_the_early_dawn.mp3",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "79eba85a606b7303428b5c52dca4c41b9ad79bdd"
   },
   {
    "id": "ave:music-tension-soft",
@@ -14553,8 +16013,10 @@
    "lufs": -16.3,
    "origin": "\"Insistent: background loop\" by yd on OpenGameArt.org, file Insistent.ogg",
    "a7_categories": [
-    "risers"
-   ]
+    "risers",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "a392aebcbc4164daa61a71955d6b622d1ebf31d9"
   },
   {
    "id": "ave:music-lofi-chill-loop",
@@ -14580,8 +16042,9 @@
    "lufs": -16.3,
    "origin": "\"Chill lofi inspired [loop edit]\" by omfgdude, loop edit by qubodup on OpenGameArt.org, file chilllofir-loop.ogg",
    "a7_categories": [
-    "other"
-   ]
+    "environment_ambience"
+   ],
+   "sha1": "50837457646361ee80797a31c72ceb58a80c89e0"
   },
   {
    "id": "ave:music-energetic-jazz-funk",
@@ -14608,7 +16071,8 @@
    "origin": "\"Drive\" by Zane Little Music on OpenGameArt.org, file drive.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "18a20f984d96487d29c5d2ec40975d5e84f7069c"
   },
   {
    "id": "ave:music-emotional-piano-loop",
@@ -14635,7 +16099,8 @@
    "origin": "\"Emotional piano loop\" by extenz on OpenGameArt.org, file Piano Loop.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "7c635855e870c0aeb2698e95609691eed2d0253f"
   },
   {
    "id": "ave:music-happy-clap-17s",
@@ -14662,7 +16127,8 @@
    "origin": "\"Happy Clappy Loop\" by OwlishMedia on OpenGameArt.org, file HappyClappyLoop.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "d930bf6597f19fafbd0486cd33b80bd27aefcba4"
   },
   {
    "id": "ave:music-tension-22s",
@@ -14688,8 +16154,10 @@
    "origin": "\"Elevate (+ instrument tracks)\" by Fupi on OpenGameArt.org, file tensepart_0.ogg",
    "a7_categories": [
     "risers",
-    "lab_science"
-   ]
+    "lab_science",
+    "cinematic_atmosphere"
+   ],
+   "sha1": "497c8e081fb90b37ad5a38e58af9d38581e03225"
   },
   {
    "id": "ave:music-lofi-lobby",
@@ -14715,7 +16183,8 @@
    "origin": "\"In the Lobby\" by Umplix on OpenGameArt.org, file in_the_lobby.wav",
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "a16e0ffd32acc9fccd9bc8a151d9a0940fb82e27"
   },
   {
    "id": "ave:music-energetic-22s",
@@ -14741,7 +16210,8 @@
    "origin": "\"Elevate (+ instrument tracks)\" by Fupi on OpenGameArt.org, file happypart.ogg",
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "20855acdd1d03df1c8470855f37316019d0f42e3"
   },
   {
    "id": "om:chime",
@@ -14764,7 +16234,8 @@
    "lufs": null,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "823819f45b87592098e5396a6876761fafc30b02"
   },
   {
    "id": "om:click-soft",
@@ -14788,7 +16259,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6d550d3f18c8de116a8cd0c73a9abafc382de81f"
   },
   {
    "id": "om:click",
@@ -14811,7 +16283,9 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "6d550d3f18c8de116a8cd0c73a9abafc382de81f",
+   "duplicate_of": "om:click-soft"
   },
   {
    "id": "om:error",
@@ -14834,7 +16308,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "cf4d77b753bf3994b43741e85e97809a13a6b6a7"
   },
   {
    "id": "om:glitch-1",
@@ -14860,7 +16335,8 @@
     "cinematic_impacts",
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "85e688a63a2ea783351093afddc3b234aecd6472"
   },
   {
    "id": "om:glitch-2",
@@ -14884,7 +16360,8 @@
    "lufs": null,
    "a7_categories": [
     "transitions"
-   ]
+   ],
+   "sha1": "a9159d00d7a679777f375119199a0e0c21824661"
   },
   {
    "id": "om:glitch-3",
@@ -14909,7 +16386,8 @@
    "a7_categories": [
     "lab_science",
     "transitions"
-   ]
+   ],
+   "sha1": "e837077af9756d39ab7424476801c8d06bd402d9"
   },
   {
    "id": "om:impact-bass-1",
@@ -14934,7 +16412,8 @@
    "lufs": null,
    "a7_categories": [
     "cinematic_impacts"
-   ]
+   ],
+   "sha1": "8d2da7b68dc575d9ae59a8e960ae8da12cccaef9"
   },
   {
    "id": "om:impact-bass-2",
@@ -14960,7 +16439,8 @@
    "a7_categories": [
     "cinematic_impacts",
     "risers"
-   ]
+   ],
+   "sha1": "a3c620f7bedf800bd41d6371d0b80dfbd2713e00"
   },
   {
    "id": "om:key-press",
@@ -14984,7 +16464,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "9d8a2a403428380a15961a23dec388ed28ebedb0"
   },
   {
    "id": "om:notification",
@@ -15007,7 +16488,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "54cdec0b155ff2a9041fc2f076138eba67f5c85f"
   },
   {
    "id": "om:ping",
@@ -15030,7 +16512,8 @@
    "lufs": null,
    "a7_categories": [
     "lab_science"
-   ]
+   ],
+   "sha1": "90c6005c198292de137c127cd8fe5e8ef0b534a2"
   },
   {
    "id": "om:pop",
@@ -15053,7 +16536,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "49a1fbcdb84e81bfab24e35107cd98666a91c966"
   },
   {
    "id": "om:riser",
@@ -15077,7 +16561,8 @@
    "a7_categories": [
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "68b27f5e3dd6e40bad54f0bc2f476ad964f54657"
   },
   {
    "id": "om:sparkle",
@@ -15100,7 +16585,8 @@
    "lufs": null,
    "a7_categories": [
     "particles"
-   ]
+   ],
+   "sha1": "9a472aa9c80caf1fbb68238a8781e1aa684b9253"
   },
   {
    "id": "om:typing",
@@ -15123,7 +16609,8 @@
    "lufs": null,
    "a7_categories": [
     "other"
-   ]
+   ],
+   "sha1": "753ad04a3fc33443a92b05feb00d3dccfa59786d"
   },
   {
    "id": "om:whoosh-cinematic",
@@ -15149,7 +16636,8 @@
     "whooshes",
     "risers",
     "transitions"
-   ]
+   ],
+   "sha1": "d4ee9428263789f74a10ed2d2e29dc3d0f328767"
   },
   {
    "id": "om:whoosh-short",
@@ -15174,7 +16662,8 @@
    "a7_categories": [
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "688588eef3c5e5a239334ee107a467784babc29b"
   },
   {
    "id": "om:whoosh",
@@ -15199,7 +16688,9 @@
     "cinematic_impacts",
     "whooshes",
     "transitions"
-   ]
+   ],
+   "sha1": "688588eef3c5e5a239334ee107a467784babc29b",
+   "duplicate_of": "om:whoosh-short"
   }
  ]
 }

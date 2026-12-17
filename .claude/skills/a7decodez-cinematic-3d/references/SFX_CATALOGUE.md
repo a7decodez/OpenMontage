@@ -2,18 +2,23 @@
 
 Sources indexed:
 - sfx-kit: 320 sounds
+- A7 library: 25 from A7 synthesised (scripts/sfx_synth.py)
+- A7-Sfx-kit: empty (the GitHub repository had no commits on 2026-12-16)
 - agent-video-editor: 128 sounds (incl. music)
 - openmontage-hyperframes: 19 sounds
-- A7-Sfx-kit: no sounds.json (0 audio files found); the GitHub repository was empty when this skill was built
+- duplicates hidden (same SHA-1 as an earlier entry): 2
 
 Licences: sfx-kit and agent-video-editor are CC0 1.0 (commercial use, no credit). OpenMontage hyperframes
 sounds are under the Pixabay Content Licence (commercial use, no credit; do not resell the raw files).
-Check `licence` per entry before a commercial release.
+A7 library entries carry their own licence: 'A7 synthesised' beds are own work released CC0 1.0; Commons
+recordings were accepted only when the file's Commons licence metadata said CC0 (author and page URL kept).
+UNVERIFIED entries are never offered by `search --commercial`. Check `licence` per entry before a release.
 
 ## cinematic_impacts (72)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-heartbeat-slow | 30.0 |  | CC0 1.0 | Slow heartbeat at 62 bpm; sleep, body, suspense |
 | ave:dry-thud | 0.18 |  | CC0 1.0 | A stamp or mark that lands (a total, an approval). |
 | ave:impact-soft-1 | 0.527 |  | CC0 1.0 | A chapter card or a headline that settles. One per card. |
 | ave:impact-soft-2 | 0.569 |  | CC0 1.0 | Variant of impact-soft-1. |
@@ -37,7 +42,6 @@ Check `licence` per entry before a commercial release.
 | om:glitch-1 | 2.64 |  | Pixabay Content License | Punchy digital glitch — hard-cut accent or sudden reveal. Trigger on t |
 | om:impact-bass-1 | 2.12 |  | Pixabay Content License | Bass impact hit — logo/hero snap, headline slam. Trigger on the visual |
 | om:impact-bass-2 | 2.59 |  | Pixabay Content License | Bass impact with a short swell — brief anticipation then a deep hit. P |
-| om:whoosh | 0.57 |  | Pixabay Content License | Punchy whoosh/impact — fast reveal or hard transition accent. Sync to  |
 | sfxkit:bass-808-long | 2.554 | 0.011 | CC0 1.0 | A punchy accent on a beat or a cut |
 | sfxkit:bass-808-medium | 1.469 | 0.011 | CC0 1.0 | A punchy accent on a beat or a cut |
 | sfxkit:bass-808-short | 0.683 | 0.011 | CC0 1.0 | A punchy accent on a beat or a cut |
@@ -76,7 +80,7 @@ Check `licence` per entry before a commercial release.
 | sfxkit:impact-medium-soft | 0.21 | 0.013 | CC0 1.0 | Cards and panels landing |
 | … 12 more: use `search` | | | | |
 
-## whooshes (40)
+## whooshes (39)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
@@ -86,7 +90,6 @@ Check `licence` per entry before a commercial release.
 | ave:whoosh-reverse-1s | 1.1 |  | CC0 1.0 | Reverse whoosh that sucks into a cut: place its end on the cut. Good b |
 | ave:whoosh-short | 0.35 |  | CC0 1.0 | Quick entrance of a graphic or card that sweeps across the screen. |
 | ave:whoosh-soft | 0.7 |  | CC0 1.0 | Chapter change or a title card entering. One per section transition, n |
-| om:whoosh | 0.57 |  | Pixabay Content License | Punchy whoosh/impact — fast reveal or hard transition accent. Sync to  |
 | om:whoosh-cinematic | 5.54 |  | Pixabay Content License | Cinematic whoosh build (~5.5s) — sweeping scene transition. Align so t |
 | om:whoosh-short | 0.57 |  | Pixabay Content License | Short whoosh — quick swipe/slide accent, fast element move, snappy tra |
 | sfxkit:boom-drop-medium | 3.441 | 0.052 | CC0 1.0 | The reveal after a build (a riser or reverse whoosh into it) |
@@ -121,10 +124,12 @@ Check `licence` per entry before a commercial release.
 | sfxkit:zip-out-medium | 0.256 | 0.023 | CC0 1.0 | Elements leaving the frame quickly |
 | sfxkit:zip-out-soft | 0.307 | 0.032 | CC0 1.0 | Elements leaving the frame quickly |
 
-## risers (66)
+## risers (68)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-heartbeat-slow | 30.0 |  | CC0 1.0 | Slow heartbeat at 62 bpm; sleep, body, suspense |
+| a7lib:a7synth-tension-drone | 30.0 |  | CC0 1.0 | Low cinematic tension drone with a slow filter breath |
 | ave:downlifter-2s | 1.87 |  | CC0 1.0 | Falling sweep for leaving a section, zooming out or returning to the o |
 | ave:riser-long-8s | 8 |  | CC0 1.0 | 8 s slow build for a cold open or a countdown to a launch moment. Too  |
 | ave:riser-medium-4s | 4 |  | CC0 1.0 | 4 s build for an intro or before a big reveal. Ends abruptly by design |
@@ -183,14 +188,13 @@ Check `licence` per entry before a commercial release.
 | sfxkit:sting-minimal-long | 2.222 | 0.797 | CC0 1.0 | Understated, elegant brands |
 | sfxkit:sting-minimal-short | 1.263 | 0.1 | CC0 1.0 | Understated, elegant brands |
 | sfxkit:sting-playful-long | 2.028 | 0.871 | CC0 1.0 | Fun, consumer and family brands |
-| sfxkit:sting-tech-long | 4.357 | 0.926 | CC0 1.0 | Software, SaaS and tech brands |
-| sfxkit:sting-warm-long | 2.476 | 0.782 | CC0 1.0 | Friendly, human brands |
-| … 6 more: use `search` | | | | |
+| … 8 more: use `search` | | | | |
 
-## mechanical (68)
+## mechanical (69)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-server-room | 30.0 |  | CC0 1.0 | Server or machine room: broadband fans and hum |
 | ave:clock-tick | 0.289 |  | CC0 1.0 | Clock tick for a deadline, a due date or time passing; repeat it once  |
 | ave:hover-1 | 0.054 |  | CC0 1.0 | Light hover / rollover tick when an animated cursor passes over a menu |
 | ave:keyboard-key-1 | 0.25 |  | CC0 1.0 | Single real keystroke (mechanical keyboard). |
@@ -250,13 +254,22 @@ Check `licence` per entry before a commercial release.
 | sfxkit:time-clock | 3.037 | 0 | CC0 1.0 | Time passing, waiting |
 | sfxkit:time-clock-fast | 2.534 | 0 | CC0 1.0 | Time running out, urgency |
 | sfxkit:time-countdown | 3.604 | 0 | CC0 1.0 | 3, 2, 1, go: launches and starts |
-| sfxkit:time-stopwatch | 1.628 | 0 | CC0 1.0 | Timing something: speed, records, races |
-| … 8 more: use `search` | | | | |
+| … 9 more: use `search` | | | | |
 
-## industrial_ambience (10)
+## industrial_ambience (20)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-city-distant | 30.0 |  | CC0 1.0 | Distant city: traffic rumble and passing swishes |
+| a7lib:a7synth-city-night | 30.0 |  | CC0 1.0 | City at night: low rumble, rare cars, one far siren |
+| a7lib:a7synth-city-traffic | 30.0 |  | CC0 1.0 | Street traffic: rumble and cars passing |
+| a7lib:a7synth-lab-hum | 30.0 |  | CC0 1.0 | Laboratory bed: mains hum and equipment fan |
+| a7lib:a7synth-lab-monitor-bed | 30.0 |  | CC0 1.0 | Lab hum with a soft monitor beep every 1.25 s |
+| a7lib:a7synth-rain-heavy | 30.0 |  | CC0 1.0 | Heavy rain with low rumble |
+| a7lib:a7synth-room-tone-bedroom-night | 30.0 |  | CC0 1.0 | Bedroom at night: still air and a faint appliance hum |
+| a7lib:a7synth-server-room | 30.0 |  | CC0 1.0 | Server or machine room: broadband fans and hum |
+| a7lib:a7synth-tension-drone | 30.0 |  | CC0 1.0 | Low cinematic tension drone with a slow filter breath |
+| a7lib:a7synth-underwater-deep | 30.0 |  | CC0 1.0 | Deep water: pressure rumble and slow large bubbles |
 | ave:ambience-office-hvac-45s | 45 |  | CC0 1.0 | Office room tone with air-conditioning hum (50 Hz) loop, under a scene |
 | sfxkit:bass-rumble-long | 4.679 | 0.052 | CC0 1.0 | Tension building under a scene |
 | sfxkit:bass-rumble-medium | 2.805 | 0.017 | CC0 1.0 | Tension building under a scene |
@@ -268,10 +281,14 @@ Check `licence` per entry before a commercial release.
 | sfxkit:digital-power-down | 0.882 | 0 | CC0 1.0 | A device or screen switching off |
 | sfxkit:digital-power-up | 1.131 | 0 | CC0 1.0 | A device or screen switching on |
 
-## lab_science (52)
+## lab_science (56)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-lab-hum | 30.0 |  | CC0 1.0 | Laboratory bed: mains hum and equipment fan |
+| a7lib:a7synth-lab-monitor-bed | 30.0 |  | CC0 1.0 | Lab hum with a soft monitor beep every 1.25 s |
+| a7lib:a7synth-neural-shimmer | 30.0 |  | CC0 1.0 | Sparse high blips: neurons firing, data, particles |
+| a7lib:a7synth-server-room | 30.0 |  | CC0 1.0 | Server or machine room: broadband fans and hum |
 | ave:ambience-room-tone-30s | 30 |  | CC0 1.0 | Neutral room tone loop: fills silences between voice takes so cuts do  |
 | ave:beep-short | 0.15 |  | CC0 1.0 | Neutral 1 kHz-ish short beep: timer, scanner, or a flat UI confirmatio |
 | ave:check-mark | 0.265 |  | CC0 1.0 | Quick two-note blip for a check mark appearing next to an item. Fine f |
@@ -325,10 +342,15 @@ Check `licence` per entry before a commercial release.
 | sfxkit:sting-tech-short | 3.143 | 0.155 | CC0 1.0 | Software, SaaS and tech brands |
 | sfxkit:time-countdown | 3.604 | 0 | CC0 1.0 | 3, 2, 1, go: launches and starts |
 
-## water_liquid (15)
+## water_liquid (20)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-ocean-waves | 30.0 |  | CC0 1.0 | Ocean swells breaking every 7-9 s |
+| a7lib:a7synth-stream-water | 30.0 |  | CC0 1.0 | Running stream with small bubbling |
+| a7lib:a7synth-underwater-bed | 30.0 |  | CC0 1.0 | Submerged low bed with sparse bubbles |
+| a7lib:a7synth-underwater-deep | 30.0 |  | CC0 1.0 | Deep water: pressure rumble and slow large bubbles |
+| a7lib:a7synth-underwater-sonar | 30.0 |  | CC0 1.0 | Deep water with a sonar ping every 4 s and its echo |
 | ave:pop-1 | 0.188 |  | CC0 1.0 | A row, a figure or a bubble appears in a graphic. |
 | sfxkit:appear-burst | 1.005 | 0.01 | CC0 1.0 | A bubble or shape bursting |
 | sfxkit:money-coins-pour | 1.125 | 0 | CC0 1.0 | Savings, revenue or rewards piling up |
@@ -345,10 +367,11 @@ Check `licence` per entry before a commercial release.
 | sfxkit:transform-fill | 1.218 | 0.003 | CC0 1.0 | A container or bar filling up |
 | sfxkit:transform-morph | 0.803 | 0.002 | CC0 1.0 | A shape morphing into another |
 
-## particles (19)
+## particles (20)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-neural-shimmer | 30.0 |  | CC0 1.0 | Sparse high blips: neurons firing, data, particles |
 | om:sparkle | 1.8 |  | Pixabay Content License | Bright sparkle / shimmer — magical reveal or 'shine' highlight on a he |
 | sfxkit:appear-dissolve | 1.15 | 0 | CC0 1.0 | An element dissolving or breaking into particles |
 | sfxkit:appear-materialise | 1.209 | 0.026 | CC0 1.0 | An element appearing out of particles |
@@ -369,15 +392,113 @@ Check `licence` per entry before a commercial release.
 | sfxkit:sting-bright-short | 1.53 | 0.139 | CC0 1.0 | Premium or tech brands |
 | sfxkit:sting-tech-long | 4.357 | 0.926 | CC0 1.0 | Software, SaaS and tech brands |
 
-## environment_ambience (3)
+## environment_ambience (28)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
+| a7lib:a7synth-birds-dawn | 30.0 |  | CC0 1.0 | Dawn birds: synthetic chirp phrases over soft air |
+| a7lib:a7synth-city-distant | 30.0 |  | CC0 1.0 | Distant city: traffic rumble and passing swishes |
+| a7lib:a7synth-city-night | 30.0 |  | CC0 1.0 | City at night: low rumble, rare cars, one far siren |
+| a7lib:a7synth-city-traffic | 30.0 |  | CC0 1.0 | Street traffic: rumble and cars passing |
+| a7lib:a7synth-fire-crackle | 30.0 |  | CC0 1.0 | Fire bed with crackles |
+| a7lib:a7synth-forest-night | 30.0 |  | CC0 1.0 | Night forest: crickets over soft wind |
+| a7lib:a7synth-heartbeat-slow | 30.0 |  | CC0 1.0 | Slow heartbeat at 62 bpm; sleep, body, suspense |
+| a7lib:a7synth-lab-hum | 30.0 |  | CC0 1.0 | Laboratory bed: mains hum and equipment fan |
+| a7lib:a7synth-lab-monitor-bed | 30.0 |  | CC0 1.0 | Lab hum with a soft monitor beep every 1.25 s |
+| a7lib:a7synth-neural-shimmer | 30.0 |  | CC0 1.0 | Sparse high blips: neurons firing, data, particles |
+| a7lib:a7synth-ocean-waves | 30.0 |  | CC0 1.0 | Ocean swells breaking every 7-9 s |
+| a7lib:a7synth-rain-heavy | 30.0 |  | CC0 1.0 | Heavy rain with low rumble |
+| a7lib:a7synth-rain-light | 30.0 |  | CC0 1.0 | Light rain on a soft surface |
+| a7lib:a7synth-room-tone-bedroom-night | 30.0 |  | CC0 1.0 | Bedroom at night: still air and a faint appliance hum |
+| a7lib:a7synth-room-tone-hall | 30.0 |  | CC0 1.0 | Large interior: airy hall tone |
+| a7lib:a7synth-room-tone-interior | 30.0 |  | CC0 1.0 | Quiet interior room tone; the floor under dialogue-free shots |
+| a7lib:a7synth-server-room | 30.0 |  | CC0 1.0 | Server or machine room: broadband fans and hum |
+| a7lib:a7synth-space-atmosphere | 30.0 |  | CC0 1.0 | Deep space atmosphere: beating sub and airy highs |
+| a7lib:a7synth-stream-water | 30.0 |  | CC0 1.0 | Running stream with small bubbling |
+| a7lib:a7synth-tension-drone | 30.0 |  | CC0 1.0 | Low cinematic tension drone with a slow filter breath |
+| a7lib:a7synth-underwater-bed | 30.0 |  | CC0 1.0 | Submerged low bed with sparse bubbles |
+| a7lib:a7synth-underwater-deep | 30.0 |  | CC0 1.0 | Deep water: pressure rumble and slow large bubbles |
+| a7lib:a7synth-underwater-sonar | 30.0 |  | CC0 1.0 | Deep water with a sonar ping every 4 s and its echo |
+| a7lib:a7synth-wind-soft | 30.0 |  | CC0 1.0 | Soft outdoor wind with slow gusts |
+| a7lib:a7synth-wind-strong | 30.0 |  | CC0 1.0 | Strong gusting wind with whistles |
 | ave:ambience-office-busy-45s | 45 |  | CC0 1.0 | Office with distant typing, clicks and paper loop, for B-roll or an in |
 | ave:ambience-office-hvac-45s | 45 |  | CC0 1.0 | Office room tone with air-conditioning hum (50 Hz) loop, under a scene |
 | ave:ambience-room-tone-30s | 30 |  | CC0 1.0 | Neutral room tone loop: fills silences between voice takes so cuts do  |
 
-## transitions (100)
+## room_tone (5)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-room-tone-bedroom-night | 30.0 |  | CC0 1.0 | Bedroom at night: still air and a faint appliance hum |
+| a7lib:a7synth-room-tone-hall | 30.0 |  | CC0 1.0 | Large interior: airy hall tone |
+| a7lib:a7synth-room-tone-interior | 30.0 |  | CC0 1.0 | Quiet interior room tone; the floor under dialogue-free shots |
+| ave:ambience-office-hvac-45s | 45 |  | CC0 1.0 | Office room tone with air-conditioning hum (50 Hz) loop, under a scene |
+| ave:ambience-room-tone-30s | 30 |  | CC0 1.0 | Neutral room tone loop: fills silences between voice takes so cuts do  |
+
+## weather (9)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-forest-night | 30.0 |  | CC0 1.0 | Night forest: crickets over soft wind |
+| a7lib:a7synth-rain-heavy | 30.0 |  | CC0 1.0 | Heavy rain with low rumble |
+| a7lib:a7synth-rain-light | 30.0 |  | CC0 1.0 | Light rain on a soft surface |
+| a7lib:a7synth-wind-soft | 30.0 |  | CC0 1.0 | Soft outdoor wind with slow gusts |
+| a7lib:a7synth-wind-strong | 30.0 |  | CC0 1.0 | Strong gusting wind with whistles |
+| sfxkit:bass-rumble-medium | 2.805 | 0.017 | CC0 1.0 | Tension building under a scene |
+| sfxkit:cinematic-thunder-big | 3.813 | 0.011 | CC0 1.0 | A shock or a big turn in the story |
+| sfxkit:cinematic-thunder-massive | 4.939 | 0.012 | CC0 1.0 | A shock or a big turn in the story |
+| sfxkit:digital-static | 0.646 | 0 | CC0 1.0 | A screen fuzzing or switching channel |
+
+## nature (7)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-birds-dawn | 30.0 |  | CC0 1.0 | Dawn birds: synthetic chirp phrases over soft air |
+| a7lib:a7synth-forest-night | 30.0 |  | CC0 1.0 | Night forest: crickets over soft wind |
+| a7lib:a7synth-ocean-waves | 30.0 |  | CC0 1.0 | Ocean swells breaking every 7-9 s |
+| a7lib:a7synth-stream-water | 30.0 |  | CC0 1.0 | Running stream with small bubbling |
+| a7lib:a7synth-underwater-bed | 30.0 |  | CC0 1.0 | Submerged low bed with sparse bubbles |
+| a7lib:a7synth-underwater-deep | 30.0 |  | CC0 1.0 | Deep water: pressure rumble and slow large bubbles |
+| sfxkit:digital-signal-drop | 0.793 | 0 | CC0 1.0 | A connection lost: a call, a stream, a network |
+
+## city_urban (5)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-city-distant | 30.0 |  | CC0 1.0 | Distant city: traffic rumble and passing swishes |
+| a7lib:a7synth-city-night | 30.0 |  | CC0 1.0 | City at night: low rumble, rare cars, one far siren |
+| a7lib:a7synth-city-traffic | 30.0 |  | CC0 1.0 | Street traffic: rumble and cars passing |
+| sfxkit:celebration-applause-big | 4.577 | 0 | CC0 1.0 | A big achievement or launch |
+| sfxkit:celebration-applause-small | 2.938 | 0 | CC0 1.0 | Praise for a person or a team |
+
+## underwater (3)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-underwater-bed | 30.0 |  | CC0 1.0 | Submerged low bed with sparse bubbles |
+| a7lib:a7synth-underwater-deep | 30.0 |  | CC0 1.0 | Deep water: pressure rumble and slow large bubbles |
+| a7lib:a7synth-underwater-sonar | 30.0 |  | CC0 1.0 | Deep water with a sonar ping every 4 s and its echo |
+
+## cinematic_atmosphere (14)
+
+| id | dur s | sync s | licence | use |
+|---|---|---|---|---|
+| a7lib:a7synth-heartbeat-slow | 30.0 |  | CC0 1.0 | Slow heartbeat at 62 bpm; sleep, body, suspense |
+| a7lib:a7synth-space-atmosphere | 30.0 |  | CC0 1.0 | Deep space atmosphere: beating sub and airy highs |
+| a7lib:a7synth-tension-drone | 30.0 |  | CC0 1.0 | Low cinematic tension drone with a slow filter breath |
+| ave:stinger-calm-pad | 4.601 |  | CC0 1.0 | Calm intro or chapter-card sting: soft pad with three bells. Plays ove |
+| ave:swell-soft-3s | 3.2 |  | CC0 1.0 | Soft pad and air swell that resolves into the next scene (intro, title |
+| sfxkit:bass-rumble-long | 4.679 | 0.052 | CC0 1.0 | Tension building under a scene |
+| sfxkit:bass-rumble-medium | 2.805 | 0.017 | CC0 1.0 | Tension building under a scene |
+| sfxkit:bass-rumble-short | 1.528 | 0.003 | CC0 1.0 | Tension building under a scene |
+| sfxkit:digital-interference | 0.866 | 0 | CC0 1.0 | A signal being disrupted or hacked |
+| sfxkit:keyboard-space-firm | 0.116 | 0.009 | CC0 1.0 | A word finishing in a typing animation |
+| sfxkit:keyboard-space-medium | 0.103 | 0.009 | CC0 1.0 | A word finishing in a typing animation |
+| sfxkit:keyboard-space-soft | 0.116 | 0.009 | CC0 1.0 | A word finishing in a typing animation |
+| sfxkit:time-clock-fast | 2.534 | 0 | CC0 1.0 | Time running out, urgency |
+| sfxkit:transform-shrink | 0.604 | 0 | CC0 1.0 | A shape or icon shrinking away |
+
+## transitions (99)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
@@ -418,7 +539,6 @@ Check `licence` per entry before a commercial release.
 | om:glitch-2 | 3.5 |  | Pixabay Content License | Harsh, longer glitch — chaotic / jarring transition or a distorted rev |
 | om:glitch-3 | 3.1 |  | Pixabay Content License | Low-key glitch texture — subtle digital shift, minimal transition that |
 | om:riser | 10.03 |  | Pixabay Content License | Long cinematic riser (~10s build, peak at the end). Trigger at (climax |
-| om:whoosh | 0.57 |  | Pixabay Content License | Punchy whoosh/impact — fast reveal or hard transition accent. Sync to  |
 | om:whoosh-cinematic | 5.54 |  | Pixabay Content License | Cinematic whoosh build (~5.5s) — sweeping scene transition. Align so t |
 | om:whoosh-short | 0.57 |  | Pixabay Content License | Short whoosh — quick swipe/slide accent, fast element move, snappy tra |
 | sfxkit:boom-drop-medium | 3.441 | 0.052 | CC0 1.0 | The reveal after a build (a riser or reverse whoosh into it) |
@@ -441,9 +561,10 @@ Check `licence` per entry before a commercial release.
 | sfxkit:digital-scramble | 0.955 | 0 | CC0 1.0 | Text or code decoding or scrambling |
 | sfxkit:digital-signal-drop | 0.793 | 0 | CC0 1.0 | A connection lost: a call, a stream, a network |
 | sfxkit:digital-static | 0.646 | 0 | CC0 1.0 | A screen fuzzing or switching channel |
-| … 40 more: use `search` | | | | |
+| sfxkit:faller-1s-soft | 0.862 | 0.01 | CC0 1.0 | Something leaving, dropping or powering down |
+| … 39 more: use `search` | | | | |
 
-## other (170)
+## other (163)
 
 | id | dur s | sync s | licence | use |
 |---|---|---|---|---|
@@ -506,5 +627,5 @@ Check `licence` per entry before a commercial release.
 | ave:success-bell | 1.598 |  | CC0 1.0 | Bell for a correct answer or a good result. |
 | ave:switch-1 | 0.167 |  | CC0 1.0 | Switch or checkbox flipping in an animated UI. |
 | ave:tap | 0.04 |  | CC0 1.0 | Selecting a row or a checkbox; very short, works in series. |
-| om:click | 0.37 |  | Pixabay Content License | Crisp UI click — button press, toggle, selection. Short accent, sync e |
-| … 110 more: use `search` | | | | |
+| om:click-soft | 0.37 |  | Pixabay Content License | Quiet short click — low-key UI tap / soft selection. Short accent, syn |
+| … 103 more: use `search` | | | | |

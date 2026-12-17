@@ -12,10 +12,16 @@ Library roots (override with environment variables):
   SFX_KIT      a7decodez/sfx-kit           (CC0, 320 sounds with sync points)       default /home/user/a7decodez/sfx-kit
   AVE_LIBRARY  agent-video-editor library  (CC0, 113 sfx + 15 music)               default /home/user/ext/agent-video-editor/skills/editing-videos/library
   OM_SFX       OpenMontage hyperframes sfx (Pixabay Content Licence, 20 sounds)   default /home/user/OpenMontage/.agents/skills/hyperframes-media/assets/sfx
-  A7_SFX_KIT   a7decodez/A7-Sfx-kit-       (empty on GitHub as of 2026-12-16; indexed when it has a sounds.json)
-A missing library is reported and skipped, never invented.
+  A7_SFX_KIT   a7decodez/A7-Sfx-kit-       (empty on GitHub as of 2026-12-16; indexed when it has a sounds.json;
+                                           audio without a manifest is listed as UNVERIFIED and never offered
+                                           for commercial use)
+  A7_LIBRARY   A7 sound library            (sounds.json in sfx-kit format with a licence per entry: beds made by
+                                           scripts/sfx_synth.py, CC0 recordings fetched by scripts/sfx_fetch_commons.py)
+                                           default /home/user/a7-sfx-library
+A missing library is reported and skipped, never invented. Identical files (same SHA-1) found in two libraries are
+kept once: the later copy is marked duplicate_of and hidden from search.
 """
-import json, os, re, sys, argparse
+import hashlib, json, os, re, sys, argparse
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -26,7 +32,9 @@ ROOTS = {
     "agent-video-editor": os.environ.get("AVE_LIBRARY", "/home/user/ext/agent-video-editor/skills/editing-videos/library"),
     "openmontage-hyperframes": os.environ.get("OM_SFX", "/home/user/OpenMontage/.agents/skills/hyperframes-media/assets/sfx"),
     "a7-sfx-kit": os.environ.get("A7_SFX_KIT", "/home/user/A7-Sfx-kit-"),
+    "a7-library": os.environ.get("A7_LIBRARY", "/home/user/a7-sfx-library"),
 }
+AUDIO_EXT = (".wav", ".mp3", ".flac", ".ogg", ".oga", ".opus", ".m4a", ".aif", ".aiff")
 
 # A7 production categories -> words that place a sound in them (matched on category, id, name, tags, description).
 A7_CATS = {
@@ -38,10 +46,17 @@ A7_CATS = {
     "lab_science": ["lab", "laboratory", "scan", "scanner", "data", "digital", "beep", "monitor", "blip", "electronic", "computer", "sci-fi", "hologram"],
     "water_liquid": ["water", "liquid", "drip", "drips", "splash", "bubble", "bubbles", "pour", "fluid", "underwater"],
     "particles": ["shimmer", "shimmers", "sparkle", "sparkles", "glitter", "dust", "magic", "twinkle", "particle", "particles", "granular", "glint"],
-    "environment_ambience": ["ambience", "ambient", "room tone", "room-tone", "wind", "rain", "forest", "night", "atmosphere"],
+    "environment_ambience": ["ambience", "ambient", "room tone", "room-tone", "wind", "rain", "forest", "night", "atmosphere", "bed"],
+    "room_tone": ["room tone", "room-tone", "interior", "air tone"],
+    "weather": ["rain", "drizzle", "downpour", "thunder", "storm", "wind", "gust", "weather", "hail", "snow"],
+    "nature": ["forest", "birds", "bird", "dawn chorus", "crickets", "insects", "ocean", "sea", "waves", "stream", "brook", "river", "nature", "jungle", "cave"],
+    "city_urban": ["city", "urban", "traffic", "street", "crowd", "car", "cars", "market", "subway"],
+    "underwater": ["underwater", "submerged", "submarine", "sonar"],
+    "cinematic_atmosphere": ["drone", "tension", "atmosphere", "atmospheric", "space", "dark", "pad", "suspense", "ominous", "heartbeat"],
     "transitions": ["transition", "transitions", "whoosh", "reverse whoosh", "swipe", "riser", "faller", "glitch", "sweep", "stinger"],
 }
 LICENCE_OK_COMMERCIAL = {"CC0 1.0", "CC0", "Pixabay Content License"}
+PRIORITY = ["sfx-kit", "a7-library", "a7-sfx-kit", "agent-video-editor", "openmontage-hyperframes"]   # who keeps a duplicate
 
 
 def _norm(s):
@@ -98,21 +113,64 @@ def load_om(root):
 
 
 def load_a7(root):
-    p = Path(root) / "sounds.json"
+    """The owner's kit. With a sounds.json it is indexed like sfx-kit (licence per entry, default "owner"); audio
+    files without one are indexed as UNVERIFIED so they can be found but never pass a commercial licence filter."""
     if not Path(root).exists(): return [], f"A7-Sfx-kit: not cloned at {root}"
-    if not p.exists():
-        n = len([x for x in Path(root).rglob("*") if x.suffix.lower() in (".wav", ".mp3", ".flac", ".ogg")])
-        return [], f"A7-Sfx-kit: no sounds.json ({n} audio files found); the GitHub repository was empty when this skill was built"
-    sounds, msg = load_sfx_kit(root)
-    for s in sounds: s["id"] = s["id"].replace("sfxkit:", "a7:"); s["source"] = "a7decodez/A7-Sfx-kit-"; s["licence"] = "owner"
-    return sounds, msg.replace("sfx-kit", "A7-Sfx-kit")
+    p = Path(root) / "sounds.json"
+    if p.exists():
+        d = json.load(open(p)); out = []
+        for s in d["sounds"]:
+            f = Path(root) / s["file"]
+            out.append(_entry("a7:" + s["id"], "a7decodez/A7-Sfx-kit-", s.get("licence", "owner"), f, s))
+        return out, f"A7-Sfx-kit: {len(out)} sounds"
+    files = sorted(x for x in Path(root).rglob("*") if x.suffix.lower() in AUDIO_EXT and ".git" not in x.parts)
+    out = [_entry("a7raw:" + re.sub(r"[^a-z0-9]+", "-", str(f.relative_to(root)).lower()).strip("-"), "a7decodez/A7-Sfx-kit- (no manifest)",
+                  "UNVERIFIED", f, dict(name=f.stem.replace("_", " ").replace("-", " "), category=f.parent.name)) for f in files]
+    return out, (f"A7-Sfx-kit: {len(out)} audio files without sounds.json, licence UNVERIFIED (add a sounds.json to clear them)"
+                 if out else "A7-Sfx-kit: empty (the GitHub repository had no commits on 2026-12-16)")
+
+
+def _entry(sid, source, licence, f, s):
+    return dict(id=sid, source=source, licence=licence, attribution=False, path=str(f), exists=f.exists(),
+                category=s.get("category", ""), name=s.get("name", sid), description=s.get("description", ""),
+                use_for=s.get("use_for", []), avoid_for=s.get("avoid_for", []), tags=s.get("tags", []),
+                duration=s.get("duration"), sync_at=(s.get("sync") or {}).get("at"), sync_meets=(s.get("sync") or {}).get("meets"),
+                lufs=(s.get("level") or {}).get("lufs"), loop=bool(s.get("loop")), author=s.get("author"),
+                source_url=s.get("source_url"), licence_url=s.get("licence_url"))
+
+
+def load_a7_library(root):
+    p = Path(root) / "sounds.json"
+    if not p.exists(): return [], f"A7 library: no sounds.json at {root} (run sfx_synth.py / sfx_fetch_commons.py)"
+    d = json.load(open(p)); out = []
+    for s in d["sounds"]:
+        out.append(_entry("a7lib:" + s["id"], s.get("source", "A7 library"), s.get("licence", "UNVERIFIED"), Path(root) / s["file"], s))
+    by = {}
+    for e in out: by[e["source"]] = by.get(e["source"], 0) + 1
+    return out, "A7 library: " + ", ".join(f"{v} from {k}" for k, v in by.items())
+
+
+def sha1(path):
+    h = hashlib.sha1()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""): h.update(b)
+    return h.hexdigest()
 
 
 def build(out_dir):
     entries, report = [], []
-    for loader, key in ((load_sfx_kit, "sfx-kit"), (load_ave, "agent-video-editor"), (load_om, "openmontage-hyperframes"), (load_a7, "a7-sfx-kit")):
-        e, msg = loader(ROOTS[key]); entries += e; report.append(msg)
-    for e in entries: e["a7_categories"] = classify(e)
+    loaders = dict([("sfx-kit", load_sfx_kit), ("agent-video-editor", load_ave), ("openmontage-hyperframes", load_om),
+                    ("a7-sfx-kit", load_a7), ("a7-library", load_a7_library)])
+    for key in PRIORITY:
+        e, msg = loaders[key](ROOTS[key]); entries += e; report.append(msg)
+    seen, dups = {}, 0
+    for e in entries:
+        e["a7_categories"] = classify(e)
+        if e["exists"]:
+            e["sha1"] = sha1(e["path"])
+            if e["sha1"] in seen: e["duplicate_of"] = seen[e["sha1"]]; dups += 1
+            else: seen[e["sha1"]] = e["id"]
+    report.append(f"duplicates hidden (same SHA-1 as an earlier entry): {dups}")
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     json.dump(dict(built_from=ROOTS, report=report, count=len(entries), sounds=entries), open(out_dir / "sfx_catalogue.json", "w"), indent=1)
     write_md(entries, report, out_dir / "SFX_CATALOGUE.md")
@@ -126,9 +184,11 @@ def write_md(entries, report, path):
          "Sources indexed:", *[f"- {m}" for m in report], "",
          "Licences: sfx-kit and agent-video-editor are CC0 1.0 (commercial use, no credit). OpenMontage hyperframes",
          "sounds are under the Pixabay Content Licence (commercial use, no credit; do not resell the raw files).",
-         "Check `licence` per entry before a commercial release.", ""]
+         "A7 library entries carry their own licence: 'A7 synthesised' beds are own work released CC0 1.0; Commons",
+         "recordings were accepted only when the file's Commons licence metadata said CC0 (author and page URL kept).",
+         "UNVERIFIED entries are never offered by `search --commercial`. Check `licence` per entry before a release.", ""]
     for c in list(A7_CATS) + ["other"]:
-        rows = [e for e in entries if c in e["a7_categories"] and e.get("category") != "music"]
+        rows = [e for e in entries if c in e["a7_categories"] and e.get("category") != "music" and not e.get("duplicate_of")]
         L += [f"## {c} ({len(rows)})", "", "| id | dur s | sync s | licence | use |", "|---|---|---|---|---|"]
         for e in sorted(rows, key=lambda e: e["id"])[:60]:
             use = (e["use_for"][0] if e["use_for"] else e["description"])[:70].replace("|", "/")
@@ -148,7 +208,7 @@ def search(entries, query, cat=None, max_dur=None, n=8, commercial=False):
     q = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 2]
     res = []
     for e in entries:
-        if e.get("category") == "music": continue
+        if e.get("category") == "music" or e.get("duplicate_of"): continue
         if cat and cat not in e["a7_categories"]: continue
         if max_dur is not None and (e["duration"] or 0) > max_dur: continue
         if commercial and e["licence"] not in LICENCE_OK_COMMERCIAL: continue
@@ -178,7 +238,7 @@ def main():
             print(f"{e['id']:44s} {str(e['duration'] or ''):>6}s{sync:12s} [{e['licence']}] {','.join(e['a7_categories'])}\n    {e['path']}")
     else:
         for c in A7_CATS:
-            k = sum(1 for e in entries if c in e["a7_categories"] and e["exists"] and e.get("category") != "music")
+            k = sum(1 for e in entries if c in e["a7_categories"] and e["exists"] and e.get("category") != "music" and not e.get("duplicate_of"))
             print(f"{c:22s} {k:4d} {'GAP: synthesise or source CC0' if k < a.min else ''}")
 
 
